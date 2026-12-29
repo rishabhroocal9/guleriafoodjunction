@@ -1,0 +1,2949 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Guleria Food Junction — Garama-garam Himachali desi-ghee siddu, stuffed paranthas, spicy red-chutney momos, cholle naan, pahadi maggi & kulhad chai. Call 8750789340.">
+<meta property="og:title" content="Guleria Food Junction — Siddu, Parantha, Momos & Chai">
+<meta property="og:description" content="Garama-garam, chatpata dhaba food: Siddu, Aloo & Paneer Parantha, Momos, Cholle & Butter Naan, Masala Maggi & Kulhad Chai. Call 8750789340.">
+<meta name="theme-color" content="#140E0B">
+<title>Guleria Food Junction — Siddu, Parantha, Momos &amp; Chai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* =====================================================================
+   GULERIA FOOD JUNCTION — BOLD MASALA, MIRCH RED & DESI GHEE GOLD
+   ===================================================================== */
+:root {
+  --tawa: #140E0B;
+  --tawa-2: #1E1510;
+  --tawa-3: #2A1D16;
+  --ivory: #FFF7EB;
+  --ivory-2: #F6E9D7;
+  --ivory-card: #FFFFFF;
+  --ink-dark: #1A110C;
+  --ink-dark-2: #544135;
+  --ink-light: #FFF7EB;
+  --ink-light-2: #DECDBB;
+
+  --mirch: #D93218;
+  --mirch-dark: #B52610;
+  --haldi: #F4A926;
+  --haldi-bright: #FFB938;
+  --haldi-ink: #1B120B;
+  --pudina: #237A48;
+
+  --rule-dark: 1px solid rgba(255, 247, 235, 0.14);
+  --rule-light: 1px solid rgba(26, 17, 12, 0.12);
+
+  --wrap: min(1320px, 100% - clamp(32px, 5vw, 88px));
+  --sec-pad: clamp(56px, 7vw, 96px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --font-display: "Barlow Condensed", Impact, sans-serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: "Caveat", Georgia, cursive;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-body);
+  background: var(--tawa);
+  color: var(--ink-light);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  background: var(--tawa);
+  color: var(--ink-light);
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, p, ul, ol, dl, dt, dd, figure {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--haldi);
+  outline-offset: 3px;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: var(--wrap);
+  margin: 0 auto;
+}
+
+/* Scroll hairline */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 120;
+  pointer-events: none;
+  transform-origin: 0% 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, var(--mirch), var(--haldi));
+}
+
+/* Veg square authentic Indian menu mark */
+.veg-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 13px;
+  height: 13px;
+  border: 1.5px solid var(--pudina);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.veg-mark::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--pudina);
+}
+
+/* Photo fallback wrapper */
+.photo-box {
+  position: relative;
+  overflow: hidden;
+  background: var(--tawa-3);
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-box.is-missing::after {
+  content: attr(data-fallback);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--haldi);
+  background: linear-gradient(135deg, #2A1D16, #140E0B);
+}
+
+/* =====================================================================
+   1. BUTTONS & TYPOGRAPHY PRIMITIVES
+   ===================================================================== */
+.script-tag {
+  font-family: var(--font-script);
+  font-size: clamp(24px, 2.2vw, 32px);
+  font-weight: 700;
+  line-height: 1;
+  display: inline-block;
+  color: var(--haldi);
+}
+
+.script-tag--mirch {
+  color: var(--mirch);
+}
+
+.display-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 5vw, 66px);
+  font-weight: 800;
+  line-height: 0.94;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 24px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 160ms var(--ease), color 160ms var(--ease), transform 140ms var(--ease), border-color 160ms var(--ease);
+}
+
+.btn:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.btn-mirch {
+  background: var(--mirch);
+  color: #FFFFFF;
+}
+
+.btn-mirch:hover {
+  background: var(--mirch-dark);
+}
+
+.btn-haldi {
+  background: var(--haldi);
+  color: var(--haldi-ink);
+}
+
+.btn-haldi:hover {
+  background: var(--haldi-bright);
+}
+
+.btn-ghost-light {
+  background: transparent;
+  color: var(--ink-light);
+  border: 1.5px solid rgba(255, 247, 235, 0.38);
+}
+
+.btn-ghost-light:hover {
+  background: var(--ink-light);
+  color: var(--ink-dark);
+  border-color: var(--ink-light);
+}
+
+.btn-dark {
+  background: var(--ink-dark);
+  color: var(--ink-light);
+}
+
+.btn-dark:hover {
+  background: var(--mirch);
+  color: #FFFFFF;
+}
+
+.btn-ghost-dark {
+  background: transparent;
+  color: var(--ink-dark);
+  border: 1.5px solid rgba(26, 17, 12, 0.32);
+}
+
+.btn-ghost-dark:hover {
+  background: var(--ink-dark);
+  color: var(--ink-light);
+  border-color: var(--ink-dark);
+}
+
+/* =====================================================================
+   2. TOP BAR — CLEAN 3-ZONE CONTRACT
+   ===================================================================== */
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  height: 68px;
+  background: rgba(20, 14, 11, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(244, 169, 38, 0.18);
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-inner {
+  width: var(--wrap);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand-mark {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.2vw, 30px);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--ivory);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.brand-mark span {
+  color: var(--haldi);
+}
+
+.main-nav {
+  display: none;
+  align-items: center;
+  gap: 28px;
+}
+
+@media (min-width: 820px) {
+  .main-nav {
+    display: flex;
+  }
+}
+
+.main-nav a {
+  position: relative;
+  padding: 6px 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-light-2);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 160ms var(--ease);
+}
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--haldi);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms var(--ease);
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+  color: #FFFFFF;
+}
+
+.main-nav a:hover::after,
+.main-nav a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.menu-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(255, 247, 235, 0.34);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (min-width: 820px) {
+  .menu-toggle-btn {
+    display: none;
+  }
+}
+
+.bag-header-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 6px;
+  background: var(--mirch);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 160ms var(--ease), transform 140ms var(--ease);
+}
+
+.bag-header-btn:hover {
+  background: var(--mirch-dark);
+}
+
+.bag-header-btn:active {
+  transform: scale(0.97);
+}
+
+/* =====================================================================
+   3. EYE-CATCHY HERO SECTION (BOLD DARK TAWA + SIZZLING COLLAGE)
+   ===================================================================== */
+.hero {
+  position: relative;
+  background:
+    radial-gradient(circle at 78% 28%, rgba(217, 50, 24, 0.24), transparent 44%),
+    radial-gradient(circle at 18% 85%, rgba(244, 169, 38, 0.14), transparent 42%),
+    var(--tawa);
+  padding: clamp(36px, 5vw, 68px) 0 clamp(44px, 6vw, 76px);
+  overflow-x: clip;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(32px, 4vw, 56px);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1.04fr 1fr;
+  }
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--haldi);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(54px, 7.6vw, 108px);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  text-wrap: balance;
+}
+
+.hero-title .accent {
+  color: var(--haldi);
+}
+
+.hero-title .script-inline {
+  font-family: var(--font-script);
+  text-transform: none;
+  font-weight: 700;
+  color: #FF6B4A;
+  font-size: 0.96em;
+  letter-spacing: 0;
+}
+
+.hero-sub {
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.55;
+  color: var(--ink-light-2);
+  max-width: 46ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.hero-highlights {
+  width: 100%;
+  margin-top: 12px;
+  padding-top: 20px;
+  border-top: var(--rule-dark);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.hero-stat strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 800;
+  line-height: 1.05;
+  color: var(--haldi);
+}
+
+.hero-stat span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--ink-light-2);
+}
+
+/* Right Hero Visual Showcase Grid */
+.hero-visual-stack {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  grid-template-rows: 220px 220px;
+  gap: 14px;
+}
+
+@media (max-width: 560px) {
+  .hero-visual-stack {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 210px 155px;
+  }
+}
+
+.hero-shot {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 247, 235, 0.14);
+  display: block;
+  transition: transform 240ms var(--ease), border-color 240ms var(--ease);
+}
+
+.hero-shot:hover {
+  transform: translateY(-4px);
+  border-color: var(--haldi);
+}
+
+.hero-shot--main {
+  grid-row: 1 / 3;
+}
+
+@media (max-width: 560px) {
+  .hero-shot--main {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+  }
+}
+
+.hero-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms var(--ease);
+}
+
+.hero-shot:hover img {
+  transform: scale(1.06);
+}
+
+.hero-shot-scrim {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 20px 16px 14px;
+  background: linear-gradient(180deg, rgba(20, 14, 11, 0) 0%, rgba(20, 14, 11, 0.9) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hero-shot-name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1;
+  color: #FFFFFF;
+}
+
+.hero-shot--main .hero-shot-name {
+  font-size: clamp(28px, 3vw, 38px);
+}
+
+.hero-shot-price {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--haldi);
+  white-space: nowrap;
+}
+
+/* =====================================================================
+   4. SPICY INFINITE MARQUEE STRIP (PURE DHABA ENERGY)
+   ===================================================================== */
+.marquee-band {
+  background: var(--mirch);
+  color: #FFFFFF;
+  border-top: 2px solid var(--haldi);
+  border-bottom: 2px solid var(--haldi);
+  overflow: hidden;
+  padding: 13px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: dhaba-scroll 28s linear infinite;
+}
+
+.marquee-band:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  padding-right: 34px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.marquee-sep {
+  color: var(--haldi);
+  font-size: 16px;
+}
+
+@keyframes dhaba-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+/* =====================================================================
+   5. MOUTH-WATERING MENU SECTION (BRIGHT TANDOORI IVORY CANVAS)
+   ===================================================================== */
+.menu-sec {
+  background: var(--ivory);
+  color: var(--ink-dark);
+  padding: var(--sec-pad) 0;
+}
+
+.sec-top {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+
+@media (min-width: 860px) {
+  .sec-top {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.sec-top .display-h2 {
+  color: var(--ink-dark);
+}
+
+.sec-sub {
+  font-size: 16px;
+  color: var(--ink-dark-2);
+  max-width: 44ch;
+  margin-top: 8px;
+}
+
+.menu-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.tab-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab-btn {
+  min-height: 42px;
+  padding: 0 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  background: var(--ivory-2);
+  color: var(--ink-dark);
+  transition: background 150ms var(--ease), color 150ms var(--ease);
+}
+
+.tab-btn:hover {
+  background: #EAD4BA;
+}
+
+.tab-btn[aria-pressed="true"] {
+  background: var(--mirch);
+  color: #FFFFFF;
+}
+
+.search-input {
+  width: min(320px, 100%);
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(26, 17, 12, 0.2);
+  background: #FFFFFF;
+  color: var(--ink-dark);
+  font-size: 14px;
+}
+
+.search-input::placeholder {
+  color: #7D685A;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--mirch);
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 680px) {
+  .food-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .food-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.food-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--ivory-card);
+  color: var(--ink-dark);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(26, 17, 12, 0.08);
+  box-shadow: 0 8px 24px rgba(42, 22, 12, 0.07);
+  transition: transform 200ms var(--ease), box-shadow 200ms var(--ease);
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px rgba(42, 22, 12, 0.14);
+}
+
+.food-card-img {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  display: block;
+}
+
+.food-card-img img {
+  transition: transform 400ms var(--ease);
+}
+
+.food-card:hover .food-card-img img {
+  transform: scale(1.06);
+}
+
+.food-card-body {
+  padding: 20px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: 8px;
+}
+
+.food-meta-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-dark-2);
+}
+
+.food-meta-hot {
+  color: var(--mirch);
+}
+
+.food-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.food-name {
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  color: var(--ink-dark);
+}
+
+.food-name a:hover {
+  color: var(--mirch);
+}
+
+.food-price {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--mirch);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.food-desc {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--ink-dark-2);
+  flex: 1 1 auto;
+}
+
+.food-foot {
+  margin-top: 10px;
+  padding-top: 14px;
+  border-top: var(--rule-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.details-link {
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-dark);
+  border-bottom: 2px solid rgba(26, 17, 12, 0.25);
+  padding-bottom: 2px;
+  white-space: nowrap;
+}
+
+.details-link:hover {
+  color: var(--mirch);
+  border-bottom-color: var(--mirch);
+}
+
+.add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 6px;
+  background: var(--mirch);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background 150ms var(--ease), transform 120ms var(--ease);
+}
+
+.add-btn:hover {
+  background: var(--ink-dark);
+}
+
+.add-btn:active {
+  transform: scale(0.96);
+}
+
+.inline-stepper {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  border-radius: 6px;
+  background: var(--ink-dark);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.inline-stepper button {
+  width: 36px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--haldi);
+  transition: background 140ms var(--ease);
+}
+
+.inline-stepper button:hover {
+  background: var(--mirch);
+  color: #FFFFFF;
+}
+
+.inline-stepper span {
+  min-width: 28px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* =====================================================================
+   6. COMBO DEALS SECTION (BOLD DARK TAWA + GOLD ACCENTS)
+   ===================================================================== */
+.combo-sec {
+  background: var(--tawa-2);
+  color: var(--ink-light);
+  padding: var(--sec-pad) 0;
+  border-top: var(--rule-dark);
+}
+
+.combo-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 880px) {
+  .combo-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.combo-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--tawa-3);
+  border: 1px solid rgba(244, 169, 38, 0.22);
+  transition: transform 200ms var(--ease), border-color 200ms var(--ease);
+}
+
+.combo-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--haldi);
+}
+
+.combo-img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.combo-img img {
+  transition: transform 420ms var(--ease);
+}
+
+.combo-card:hover .combo-img img {
+  transform: scale(1.06);
+}
+
+.combo-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: 10px;
+}
+
+.combo-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--haldi);
+}
+
+.combo-title {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 0.98;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.combo-items {
+  font-size: 14.5px;
+  color: var(--ink-light-2);
+  flex: 1 1 auto;
+}
+
+.combo-foot {
+  margin-top: 10px;
+  padding-top: 14px;
+  border-top: var(--rule-dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.combo-pricing {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.combo-price {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--haldi);
+  line-height: 1;
+}
+
+.combo-mrp {
+  font-size: 14px;
+  color: var(--ink-light-2);
+  text-decoration: line-through;
+  opacity: 0.72;
+}
+
+/* =====================================================================
+   7. CHAI & TADKA SPOTLIGHT (FIERY MIRCH RED 50/50 SPLIT)
+   ===================================================================== */
+.chai-spotlight {
+  background: var(--mirch);
+  color: #FFFFFF;
+}
+
+.chai-spot-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: stretch;
+}
+
+@media (min-width: 960px) {
+  .chai-spot-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.chai-spot-photo {
+  min-height: 360px;
+  overflow: hidden;
+}
+
+.chai-spot-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chai-spot-copy {
+  padding: clamp(40px, 6vw, 84px) clamp(24px, 5vw, 72px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 18px;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(244, 169, 38, 0.28), transparent 45%),
+    var(--mirch);
+}
+
+.chai-spot-copy .script-tag {
+  color: #FFE082;
+}
+
+.chai-spot-list {
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  margin: 6px 0 8px;
+}
+
+.chai-spot-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.chai-spot-item span:last-child {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  color: #FFE082;
+}
+
+/* =====================================================================
+   8. CRAVING PHOTO GALLERY (BOLD 6-DISH MOSAIC)
+   ===================================================================== */
+.gallery-sec {
+  background: var(--tawa);
+  padding: var(--sec-pad) 0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+@media (min-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+}
+
+.gallery-tile {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  display: block;
+  border: 1px solid rgba(255, 247, 235, 0.12);
+}
+
+.gallery-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms var(--ease);
+}
+
+.gallery-tile:hover img {
+  transform: scale(1.07);
+}
+
+.gallery-cap {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 16px 14px;
+  background: linear-gradient(180deg, rgba(20, 14, 11, 0) 0%, rgba(20, 14, 11, 0.92) 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.gallery-cap strong {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  line-height: 1;
+}
+
+.gallery-cap span {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--haldi);
+}
+
+/* =====================================================================
+   9. BOLD DIRECT CALL / ORDER BANNER
+   ===================================================================== */
+.call-banner {
+  background: var(--haldi);
+  color: var(--haldi-ink);
+  padding: clamp(48px, 6vw, 76px) 0;
+}
+
+.call-banner-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+@media (min-width: 900px) {
+  .call-banner-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.call-big-num {
+  font-family: var(--font-display);
+  font-size: clamp(50px, 7.2vw, 92px);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: 0.01em;
+  color: var(--haldi-ink);
+}
+
+.call-banner-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* =====================================================================
+   10. INNER PAGES (HERO, CHAI LIST, PDP, STORY, CONTACT)
+   ===================================================================== */
+.page-hero {
+  background:
+    radial-gradient(circle at 82% 20%, rgba(217, 50, 24, 0.2), transparent 46%),
+    var(--tawa);
+  padding: clamp(40px, 5vw, 68px) 0;
+  border-bottom: var(--rule-dark);
+}
+
+.page-hero-inner {
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.chai-list-sec {
+  background: var(--ivory);
+  color: var(--ink-dark);
+  padding: var(--sec-pad) 0;
+}
+
+.chai-list-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .chai-list-grid {
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+.chai-side-photo {
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  position: sticky;
+  top: 90px;
+}
+
+@media (max-width: 959px) {
+  .chai-side-photo {
+    position: static;
+    aspect-ratio: 16 / 10;
+  }
+}
+
+.chai-list-row {
+  padding: 22px 0;
+  border-bottom: var(--rule-light);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chai-list-row:first-child {
+  border-top: 2px solid var(--ink-dark);
+}
+
+.chai-list-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.chai-list-name {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* PDP */
+.pdp-sec {
+  background: var(--ivory);
+  color: var(--ink-dark);
+  padding: clamp(32px, 5vw, 68px) 0;
+}
+
+.pdp-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  background: #FFFFFF;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(26, 17, 12, 0.1);
+  box-shadow: 0 18px 44px rgba(32, 18, 10, 0.1);
+}
+
+@media (min-width: 920px) {
+  .pdp-card {
+    grid-template-columns: 1.15fr 1fr;
+  }
+}
+
+.pdp-photo {
+  min-height: 320px;
+}
+
+.pdp-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pdp-panel {
+  padding: clamp(24px, 4vw, 48px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.pdp-title {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 4.4vw, 56px);
+  font-weight: 800;
+  line-height: 0.94;
+  text-transform: uppercase;
+  color: var(--ink-dark);
+}
+
+.pdp-price {
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--mirch);
+  line-height: 1;
+}
+
+.pdp-points {
+  border-top: var(--rule-light);
+}
+
+.pdp-points li {
+  padding: 12px 0;
+  border-bottom: var(--rule-light);
+  font-size: 14.5px;
+  color: var(--ink-dark-2);
+  font-weight: 500;
+}
+
+/* Contact & Booking */
+.contact-sec {
+  background: var(--ivory);
+  color: var(--ink-dark);
+  padding: var(--sec-pad) 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .contact-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.form-panel {
+  background: #FFFFFF;
+  border-radius: 14px;
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid rgba(26, 17, 12, 0.1);
+  box-shadow: 0 12px 32px rgba(32, 18, 10, 0.08);
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 600px) {
+  .field-grid--2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-dark-2);
+}
+
+.field-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(26, 17, 12, 0.22);
+  background: var(--ivory);
+  color: var(--ink-dark);
+  font-size: 15px;
+}
+
+.field-input:focus {
+  outline: none;
+  border-color: var(--mirch);
+  background: #FFFFFF;
+}
+
+.slot-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.slot-btn {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(26, 17, 12, 0.22);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-dark);
+}
+
+.slot-btn[aria-pressed="true"] {
+  background: var(--mirch);
+  border-color: var(--mirch);
+  color: #FFFFFF;
+}
+
+.contact-info-card {
+  background: var(--tawa);
+  color: var(--ivory);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.contact-info-img {
+  aspect-ratio: 16 / 10;
+}
+
+.contact-info-body {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-dl {
+  border-top: var(--rule-dark);
+}
+
+.info-dl div {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: var(--rule-dark);
+  font-size: 14.5px;
+}
+
+.info-dl dt {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--haldi);
+}
+
+.confirm-box {
+  background: var(--tawa);
+  color: var(--ivory);
+  padding: 28px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.err-msg {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--mirch);
+}
+
+.drawer .err-msg {
+  color: #FF8A75;
+}
+
+/* Story Pillars */
+.story-sec {
+  background: var(--ivory);
+  color: var(--ink-dark);
+  padding: var(--sec-pad) 0;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 860px) {
+  .story-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.story-pillar {
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(26, 17, 12, 0.1);
+}
+
+.story-pillar-img {
+  aspect-ratio: 4 / 3;
+}
+
+.story-pillar-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.story-pillar h3 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* =====================================================================
+   11. FOOTER, DRAWER, MOBILE SHEET, FLOATING BAG BAR & TOAST
+   ===================================================================== */
+.site-footer {
+  background: var(--tawa);
+  color: var(--ink-light);
+  padding: 56px 0 32px;
+  border-top: 2px solid var(--tawa-3);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  padding-bottom: 36px;
+  border-bottom: var(--rule-dark);
+}
+
+@media (min-width: 860px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+.footer-links li {
+  border-bottom: var(--rule-dark);
+}
+
+.footer-links a,
+.footer-links button {
+  width: 100%;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-light-2);
+}
+
+.footer-links a:hover,
+.footer-links button:hover {
+  color: var(--haldi);
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--ink-light-2);
+}
+
+/* Drawer */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background: rgba(12, 8, 6, 0.78);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.drawer-backdrop[hidden] {
+  display: none;
+}
+
+.drawer {
+  width: min(440px, 100vw);
+  height: 100%;
+  background: var(--tawa);
+  border-left: 1px solid rgba(244, 169, 38, 0.25);
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: var(--rule-dark);
+}
+
+.bag-item {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: var(--rule-dark);
+}
+
+.bag-thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.drawer .field-input {
+  background: var(--tawa-2);
+  color: var(--ivory);
+  border-color: rgba(255, 247, 235, 0.22);
+}
+
+.drawer .field-input:focus {
+  border-color: var(--haldi);
+  background: var(--tawa-3);
+}
+
+.drawer .field-input::placeholder {
+  color: rgba(222, 205, 187, 0.65);
+}
+
+/* Mobile sheet */
+.menu-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 180;
+  background: var(--tawa);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-sheet[hidden] {
+  display: none;
+}
+
+.menu-sheet-links {
+  display: flex;
+  flex-direction: column;
+  border-top: var(--rule-dark);
+}
+
+.menu-sheet-links a {
+  padding: 18px 0;
+  border-bottom: var(--rule-dark);
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--ivory);
+}
+
+.menu-sheet-links a:hover {
+  color: var(--haldi);
+}
+
+/* Floating sticky bottom bag bar (only shown when cart has items) */
+.floating-bag-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 90;
+  width: min(520px, calc(100vw - 24px));
+  height: 54px;
+  padding: 0 8px 0 18px;
+  border-radius: 10px;
+  background: var(--mirch);
+  color: #FFFFFF;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+  border: 1.5px solid var(--haldi);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.floating-bag-bar[hidden] {
+  display: none;
+}
+
+.floating-bag-bar strong {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.floating-bag-cta {
+  height: 38px;
+  padding: 0 16px;
+  border-radius: 6px;
+  background: var(--haldi);
+  color: var(--haldi-ink);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  top: 82px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-10px);
+  z-index: 200;
+  background: var(--tawa);
+  color: var(--haldi);
+  border: 1.5px solid var(--haldi);
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+  transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+}
+
+.toast.is-open {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (max-width: 600px) {
+  .brand-mark {
+    font-size: 21px;
+  }
+  .bag-header-btn {
+    padding: 0 12px;
+    font-size: 11.5px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
+
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <a class="brand-mark" href="#/">Guleria <span>Food Junction</span></a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/menu" data-nav="menu">Menu</a>
+      <a href="#/combos" data-nav="combos">Combos</a>
+      <a href="#/chai" data-nav="chai">Chai Bar</a>
+      <a href="#/contact" data-nav="contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="menu-toggle-btn" id="menu-open-btn" aria-controls="menu-sheet" aria-expanded="false">Menu</button>
+      <button type="button" class="bag-header-btn" id="bag-open-btn">Order Bag <span class="tnum" id="bag-count">(0)</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand-mark" href="#/">Guleria <span>Food Junction</span></a>
+        <p style="margin-top:12px;max-width:40ch;color:var(--ink-light-2);font-size:14.5px">
+          Garama-garam Himachali desi-ghee siddu, tandoori aloo &amp; paneer paranthas, fiery momos, dhaba cholle naan, pahadi masala maggi aur kulhad chai.
+        </p>
+        <p style="margin-top:14px;font-family:var(--font-display);font-size:28px;font-weight:800;color:var(--haldi)" class="tnum">
+          <a href="tel:+918750789340">CALL: 8750789340</a>
+        </p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;font-size:14.5px;color:var(--ink-light-2)">
+        <p style="font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--haldi)">Timings &amp; Service</p>
+        <p>Open Daily · 8:00 AM to 10:30 PM</p>
+        <p>Dine-In · Hot Takeaway Parcels</p>
+        <p>Bulk Chai, Momos &amp; Siddu Orders</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#/menu">Full Dhaba Menu <span>→</span></a></li>
+        <li><a href="#/combos">Value Combos <span>→</span></a></li>
+        <li><a href="#/chai">Chai &amp; Thanda Bar <span>→</span></a></li>
+        <li><a href="#/story">Our Story <span>→</span></a></li>
+        <li><a href="#/contact">Book Parcel / Call <span>→</span></a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>Guleria Food Junction · 100% Pure Veg Dhaba</span>
+      <span class="tnum">Order Phone: <a href="tel:+918750789340" style="color:var(--haldi);font-weight:700">8750789340</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Bottom Cart Bar -->
+<div class="floating-bag-bar" id="floating-bag-bar" hidden>
+  <strong class="tnum" id="floating-bag-text">0 Items · Rs. 0</strong>
+  <button type="button" class="floating-bag-cta" id="floating-bag-btn">View Order Bag →</button>
+</div>
+
+<!-- Mobile Navigation Sheet -->
+<div class="menu-sheet" id="menu-sheet" role="dialog" aria-modal="true" aria-label="Mobile menu" hidden>
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <span class="brand-mark">Guleria <span>Food Junction</span></span>
+    <button type="button" class="btn btn-ghost-light" id="menu-close-btn" style="min-height:40px;padding:0 16px">Close</button>
+  </div>
+  <nav class="menu-sheet-links" aria-label="Mobile navigation">
+    <a href="#/">Home</a>
+    <a href="#/menu">Full Menu</a>
+    <a href="#/combos">Value Combos</a>
+    <a href="#/chai">Chai Bar</a>
+    <a href="#/story">Our Story</a>
+    <a href="#/contact">Contact</a>
+  </nav>
+  <a class="btn btn-haldi tnum" href="tel:+918750789340" style="width:100%">Call to Order · 8750789340</a>
+</div>
+
+<!-- Slide-Over Order Bag Drawer -->
+<div class="drawer-backdrop" id="bag-backdrop" hidden>
+  <aside class="drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-heading">
+    <div class="drawer-head">
+      <div>
+        <p style="font-size:11.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--haldi)">Hot Parcel &amp; Pickup</p>
+        <h2 id="bag-heading" style="font-family:var(--font-display);font-size:32px;font-weight:800;text-transform:uppercase;line-height:1">Your Order</h2>
+      </div>
+      <button type="button" class="btn btn-ghost-light" id="bag-close-btn" style="min-height:38px;padding:0 14px">Close</button>
+    </div>
+    <div id="bag-body" style="display:flex;flex-direction:column;flex:1 1 auto"></div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module">
+import {
+  initGlobalMotion,
+  choreographRoute,
+  animateDishFilterCards,
+  animateDrawerOpen,
+  animateDrawerClose,
+  animateMenuSheetOpen,
+  animateMenuSheetClose,
+  animateConfirmCard
+} from "./src/motion.ts";
+
+(() => {
+  "use strict";
+
+  const PHONE = "8750789340";
+  const PHONE_TEL = "tel:+918750789340";
+  const BAG_KEY = "guleria_food_junction_bag_v2";
+
+  const PHOTOS = {
+    siddu: "./src/assets/images/dish_siddu_ghee_1798520748246.jpg",
+    parantha: "./src/assets/images/dish_parantha_butter_1798520747560.jpg",
+    momos: "./src/assets/images/dish_momos_chutney_1798520749073.jpg",
+    cholleNaan: "./src/assets/images/dish_cholle_naan_1798520750130.jpg",
+    maggi: "./src/assets/images/dish_pahadi_maggi_1798520751384.jpg",
+    chai: "./src/assets/images/dish_kulhad_chai_1798520750631.jpg"
+  };
+
+  const DISHES = [
+    {
+      slug: "himachali-ghee-siddu",
+      name: "Himachali Ghee Siddu",
+      category: "SIDDU & MOMOS",
+      tag: "Bestseller · Hot Desi Ghee",
+      hot: true,
+      price: 120,
+      img: PHOTOS.siddu,
+      alt: "Steamed Himachali Siddu sliced open with walnut stuffing and warm melted desi ghee",
+      short: "Soft steamed walnut-stuffed pahadi siddu drenched in warm desi ghee with green pudina & teekhi red chutney.",
+      details: "Fresh fermented dough filled generously with spiced walnut paste & herbs, steamed till fluffy, sliced hot and topped with pure desi ghee.",
+      points: ["100% fresh steamed on order", "Generous hot desi ghee pour", "Served with green mint & red chili chutney"],
+      pair: "Kulhad Masala Chai (Rs. 35)"
+    },
+    {
+      slug: "tandoori-aloo-parantha",
+      name: "Tandoori Aloo Parantha",
+      category: "PARANTHA & NAAN",
+      tag: "White Makkhan · Dahi & Achaar",
+      hot: true,
+      price: 80,
+      img: PHOTOS.parantha,
+      alt: "Golden crispy aloo parantha topped with melting white butter beside curd and pickle",
+      short: "Crispy blistered aloo parantha straight off the tawa with a huge scoop of white makkhan, thanda dahi & mango achaar.",
+      details: "Stuffed edge-to-edge with roasted-jeera spiced potatoes, green chilies & fresh dhaniya, cooked crisp golden with desi ghee.",
+      points: ["Chakki whole-wheat flaky layers", "Melting homemade white butter", "Chilled masala dahi & tangy achaar included"],
+      pair: "Punjabi Malai Lassi (Rs. 60)"
+    },
+    {
+      slug: "steamed-pahadi-momos",
+      name: "Steamed Pahadi Momos",
+      category: "SIDDU & MOMOS",
+      tag: "8 Pcs · Teekhi Red Chutney",
+      hot: true,
+      price: 90,
+      img: PHOTOS.momos,
+      alt: "Handmade pleated steamed momos with fiery red tomato-garlic chutney",
+      short: "8 juicy hand-pleated veg momos steaming hot from the steamer with our fiery roasted tomato-garlic lal chutney.",
+      details: "Paper-thin wrappers loaded with crunchy cabbage, carrot, onion & mountain garlic. Want them crunchy? Ask for fried momos!",
+      points: ["8 big hand-pleated momos per plate", "Fiery roasted red tomato-garlic chutney", "Creamy sesame dip included on side"],
+      pair: "Pahadi Masala Maggi (Rs. 70)"
+    },
+    {
+      slug: "dhaba-cholle-butter-naan",
+      name: "Cholle & Butter Naan",
+      category: "PARANTHA & NAAN",
+      tag: "Full Meal · 2 Butter Naans",
+      hot: true,
+      price: 140,
+      img: PHOTOS.cholleNaan,
+      alt: "Dark spiced Punjabi cholle masala beside hot blistered butter garlic naan and red onions",
+      short: "Chatpate dark Punjabi cholle slow-cooked with anardana & tadka, served with 2 hot tandoori butter naans & sirka pyaz.",
+      details: "Rich, tangy, deeply spiced chickpeas simmered slow in an iron kadhai alongside puffy butter-brushed naans straight off the clay tandoor.",
+      points: ["Slow-simmered dark masala cholle", "2 hot hand-stretched butter naans", "Sirka pyaz, green chili & lime wedge"],
+      pair: "Nimbu Pudina Shikanji (Rs. 40)"
+    },
+    {
+      slug: "pahadi-masala-maggi",
+      name: "Pahadi Masala Maggi",
+      category: "MAGGI & CHAI",
+      tag: "Butter Tadka · Extra Masala",
+      hot: true,
+      price: 70,
+      img: PHOTOS.maggi,
+      alt: "Steaming bowl of Pahadi Masala Maggi with green peas, diced tomatoes and melting butter cube",
+      short: "Garama-garam pahadi style Maggi cooked with sweet matar, tomatoes, hari mirch & a melting cube of Amul butter.",
+      details: "Slightly soupy, spicy, full of mountain nostalgia. Tossed in butter with double masala and topped with fresh coriander.",
+      points: ["Fresh onion, tomato, peas & chili tadka", "Topped with melting butter cube", "Add cheese option in order notes"],
+      pair: "Kulhad Masala Chai (Rs. 35)"
+    },
+    {
+      slug: "kulhad-masala-chai",
+      name: "Kulhad Masala Chai",
+      category: "MAGGI & CHAI",
+      tag: "Adrak Elaichi · Clay Kulhad",
+      hot: true,
+      price: 35,
+      img: PHOTOS.chai,
+      alt: "Frothy clay kulhad masala chai cups beside brass kettle",
+      short: "Kadak doodh-patti chai boiled with fresh pounded adrak, elaichi & secret masala — poured frothy into mitti ka kulhad.",
+      details: "Simmering nonstop in our brass kettle from 8 AM to 10:30 PM. Strong, aromatic, and soul-warming with every single dish.",
+      points: ["Fresh pounded ginger & green cardamom", "Full-cream slow-boiled kadak chai", "Earthen clay kulhad aroma"],
+      pair: "Tandoori Aloo Parantha (Rs. 80)"
+    },
+    {
+      slug: "fried-kurkure-momos",
+      name: "Crispy Fried Veg Momos",
+      category: "SIDDU & MOMOS",
+      tag: "8 Pcs · Extra Crunchy",
+      hot: false,
+      price: 100,
+      img: PHOTOS.momos,
+      alt: "Golden crispy fried momos with fiery red chutney",
+      short: "Our signature hand-pleated veg momos golden-fried till extra crunchy outside, tossed with chaat masala & fiery chutney.",
+      details: "Built for evening cravings! Crispy golden bite outside, juicy spiced veg filling inside, served straight with red chili-garlic dip.",
+      points: ["Extra crunchy golden fry", "Lightly dusted with tangy chaat masala", "Served with double red garlic chutney"],
+      pair: "Nimbu Pudina Shikanji (Rs. 40)"
+    },
+    {
+      slug: "paneer-stuffed-parantha",
+      name: "Paneer Stuffed Parantha",
+      category: "PARANTHA & NAAN",
+      tag: "Malai Paneer · Desi Ghee",
+      hot: false,
+      price: 110,
+      img: PHOTOS.parantha,
+      alt: "Crispy stuffed paneer parantha topped with white butter",
+      short: "Heavy dhaba-style parantha packed with spiced fresh crumbled paneer, kasuri methi & chilies with dahi & pickle.",
+      details: "Soft fresh malai paneer tossed with roasted cumin, coriander and green chili sealed inside golden flaky ghee-toasted wheat layers.",
+      points: ["Generous fresh malai paneer filling", "Cooked crisp in pure desi ghee", "Served with cool dahi & achaar"],
+      pair: "Kulhad Masala Chai (Rs. 35)"
+    },
+    {
+      slug: "butter-garlic-naan",
+      name: "Butter Garlic Naan",
+      category: "PARANTHA & NAAN",
+      tag: "Clay Tandoor · Roasted Garlic",
+      hot: false,
+      price: 50,
+      img: PHOTOS.cholleNaan,
+      alt: "Fresh puffy butter garlic naan brushed with melted ghee and coriander",
+      short: "Soft puffy tandoori naan blistered hot with minced garlic, fresh dhaniya & generous salted butter brush.",
+      details: "Stretch-baked on glowing clay tandoor walls until smoky underneath and pillowy inside. Perfect add-on for extra cholle!",
+      points: ["Hand-stretched fermented dough", "Fresh minced garlic & coriander", "Brushed hot with melted butter"],
+      pair: "Special Punjabi Cholle Plate (Rs. 90)"
+    },
+    {
+      slug: "special-punjabi-cholle",
+      name: "Special Punjabi Cholle",
+      category: "PARANTHA & NAAN",
+      tag: "Tangy Tadka · Sirka Pyaz",
+      hot: false,
+      price: 90,
+      img: PHOTOS.cholleNaan,
+      alt: "Rich dark Punjabi cholle masala topped with ginger juliennes",
+      short: "Full bowl of tangy dark masala chickpeas finished with desi ghee tadka, ginger laccha, green chili & lemon.",
+      details: "Slow-simmered using roasted whole spices, anardana & amchoor for that unmistakable chatpata dhaba punch.",
+      points: ["Overnight-soaked soft kabuli chana", "Iron-kadhai roasted spice blend", "Tangy pickled onions included"],
+      pair: "Butter Garlic Naan (Rs. 50)"
+    },
+    {
+      slug: "cheese-butter-maggi",
+      name: "Cheese Butter Maggi",
+      category: "MAGGI & CHAI",
+      tag: "Loaded Cheese · Hot Spice",
+      hot: false,
+      price: 95,
+      img: PHOTOS.maggi,
+      alt: "Steaming cheesy butter masala maggi noodles",
+      short: "Extra-creamy pahadi masala Maggi melted with rich cheese & butter, spiced with green chilies and cracked pepper.",
+      details: "Ultimate rainy-day mountain comfort — gooey, buttery, spicy and impossible to stop eating after one forkful.",
+      points: ["Melted cheese folded into masala broth", "Finished with extra butter & chili", "Served piping hot"],
+      pair: "Kadak Adrak Chai (Rs. 25)"
+    }
+  ];
+
+  const COMBOS = [
+    {
+      slug: "combo-pahadi-snack",
+      kicker: "Save Rs. 15 · Best for One",
+      name: "Siddu + Kulhad Chai",
+      items: "1 Himachali Ghee Siddu (with 2 chutneys) + 1 Hot Kulhad Masala Chai",
+      price: 140,
+      mrp: 155,
+      img: PHOTOS.siddu
+    },
+    {
+      slug: "combo-momo-maggi-adda",
+      kicker: "Save Rs. 20 · Friends Special",
+      name: "Momo & Maggi Adda",
+      items: "1 Plate Steamed Momos (8 pcs) + 1 Pahadi Masala Maggi + 2 Kulhad Chai",
+      price: 210,
+      mrp: 230,
+      img: PHOTOS.maggi
+    },
+    {
+      slug: "combo-full-dhaba-feast",
+      kicker: "Save Rs. 20 · Full Hunger",
+      name: "Full Dhaba Feast",
+      items: "1 Cholle & 2 Butter Naans + 1 Tandoori Aloo Parantha + 1 Sweet Malai Lassi",
+      price: 260,
+      mrp: 280,
+      img: PHOTOS.cholleNaan
+    }
+  ];
+
+  const CHAI_BAR = [
+    { slug: "kulhad-masala-chai", name: "Kulhad Masala Chai", price: 35, style: "Signature", notes: "Full-cream milk boiled strong with pounded fresh adrak, green elaichi & warm chai masala in earthen clay kulhad." },
+    { slug: "adrak-cutting-chai", name: "Kadak Adrak Cutting", price: 25, style: "Hot Tea", notes: "Punchy extra-ginger roadside kadak chai for instant energy with hot momos or paranthas." },
+    { slug: "kangra-green-tea", name: "Himachali Kangra Tea", price: 40, style: "Mountain Brew", notes: "Fragrant whole-leaf green tea finished with a splash of lemon and raw honey beside desi-ghee siddu." },
+    { slug: "sweet-malai-lassi", name: "Punjabi Malai Lassi", price: 60, style: "Thanda", notes: "Thick chilled dahi churned frothy with cardamom and creamy malai in a tall glass." },
+    { slug: "nimbu-pudina-shikanji", name: "Nimbu Pudina Shikanji", price: 40, style: "Chatpata Cooler", notes: "Fresh crushed mint, lime juice, kala namak & roasted jeera — cuts right through fiery chutney & butter naan." },
+    { slug: "hot-badam-milk", name: "Kesariya Badam Milk", price: 60, style: "Evening Special", notes: "Slow-reduced warm milk with crushed almonds, saffron strands & elaichi served steaming hot." }
+  ];
+
+  function loadBag() {
+    try {
+      const d = JSON.parse(localStorage.getItem(BAG_KEY) || "[]");
+      return Array.isArray(d) ? d : [];
+    } catch {
+      return [];
+    }
+  }
+
+  const state = {
+    homeCat: "ALL",
+    menuCat: "ALL",
+    menuSearch: "",
+    bag: loadBag()
+  };
+
+  function saveBag() {
+    try {
+      localStorage.setItem(BAG_KEY, JSON.stringify(state.bag));
+    } catch {
+      // ignore
+    }
+  }
+
+  function h(tag, attrs = {}, children = []) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v === null || v === undefined) continue;
+      if (k === "class") el.className = v;
+      else if (k === "hidden") el.hidden = Boolean(v);
+      else el.setAttribute(k, String(v));
+    }
+    for (const c of (Array.isArray(children) ? children : [children])) {
+      if (c === null || c === undefined) continue;
+      el.appendChild(typeof c === "string" || typeof c === "number" ? document.createTextNode(String(c)) : c);
+    }
+    return el;
+  }
+
+  function photoBox(src, alt, label, cls = "") {
+    const box = h("div", { class: `photo-box ${cls}`, "data-fallback": label });
+    const img = h("img", { src, alt, loading: "eager", decoding: "async", referrerpolicy: "no-referrer" });
+    img.addEventListener("error", () => box.classList.add("is-missing"), { once: true });
+    box.appendChild(img);
+    return box;
+  }
+
+  const toastEl = document.getElementById("toast");
+  let toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("is-open");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("is-open"), 1900);
+  }
+
+  function findCatalogItem(slug) {
+    const dish = DISHES.find((d) => d.slug === slug);
+    if (dish) return { slug: dish.slug, name: dish.name, price: dish.price, img: dish.img };
+    const combo = COMBOS.find((c) => c.slug === slug);
+    if (combo) return { slug: combo.slug, name: combo.name, price: combo.price, img: combo.img };
+    const drink = CHAI_BAR.find((b) => b.slug === slug);
+    if (drink) return { slug: drink.slug, name: drink.name, price: drink.price, img: PHOTOS.chai };
+    return null;
+  }
+
+  function getQty(slug) {
+    const found = state.bag.find((i) => i.slug === slug);
+    return found ? found.qty : 0;
+  }
+
+  function syncAllBagUI() {
+    saveBag();
+    const totalCount = state.bag.reduce((s, i) => s + i.qty, 0);
+    const totalPrice = state.bag.reduce((s, i) => s + i.price * i.qty, 0);
+    document.getElementById("bag-count").textContent = `(${totalCount})`;
+
+    const bar = document.getElementById("floating-bag-bar");
+    const barText = document.getElementById("floating-bag-text");
+    if (totalCount > 0) {
+      bar.hidden = false;
+      barText.textContent = `${totalCount} Item${totalCount === 1 ? "" : "s"} · Rs. ${totalPrice}`;
+    } else {
+      bar.hidden = true;
+    }
+
+    // Update any inline add/stepper slots visible on the page
+    document.querySelectorAll("[data-bag-slot]").forEach((slot) => {
+      const slug = slot.getAttribute("data-bag-slot");
+      slot.innerHTML = "";
+      slot.appendChild(buildBagControl(slug, slot.getAttribute("data-add-label") || "+ Add"));
+    });
+  }
+
+  function changeQty(slug, delta) {
+    const existing = state.bag.find((i) => i.slug === slug);
+    if (existing) {
+      existing.qty += delta;
+      if (existing.qty <= 0) {
+        state.bag = state.bag.filter((i) => i.slug !== slug);
+        showToast(`Removed ${existing.name}`);
+      } else if (delta > 0) {
+        showToast(`${existing.name} (${existing.qty}) added`);
+      }
+    } else if (delta > 0) {
+      const item = findCatalogItem(slug);
+      if (!item) return;
+      state.bag.push({ ...item, qty: 1 });
+      showToast(`Added ${item.name} · Rs. ${item.price}`);
+    }
+    syncAllBagUI();
+  }
+
+  function buildBagControl(slug, addLabel = "+ Add") {
+    const qty = getQty(slug);
+    if (qty <= 0) {
+      const btn = h("button", { type: "button", class: "add-btn" }, addLabel);
+      btn.addEventListener("click", () => changeQty(slug, 1));
+      return btn;
+    }
+    const dec = h("button", { type: "button", "aria-label": "Decrease quantity" }, "−");
+    const inc = h("button", { type: "button", "aria-label": "Increase quantity" }, "+");
+    dec.addEventListener("click", () => changeQty(slug, -1));
+    inc.addEventListener("click", () => changeQty(slug, 1));
+    return h("div", { class: "inline-stepper tnum" }, [dec, h("span", {}, String(qty)), inc]);
+  }
+
+  function bagSlot(slug, addLabel = "+ Add") {
+    return h("div", { "data-bag-slot": slug, "data-add-label": addLabel }, buildBagControl(slug, addLabel));
+  }
+
+  /* ---------- Drawer ---------- */
+  const bagBackdrop = document.getElementById("bag-backdrop");
+  const bagDrawer = document.getElementById("bag-drawer");
+  const bagBody = document.getElementById("bag-body");
+
+  function renderBag(receipt = null) {
+    bagBody.innerHTML = "";
+    if (receipt) {
+      const box = h("div", { class: "confirm-box", style: "margin-top:24px;border:1px solid var(--haldi)" }, [
+        h("p", { style: "font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--haldi)" }, "Order Ready to Confirm"),
+        h("h3", { class: "tnum", style: "font-family:var(--font-display);font-size:36px;font-weight:800;line-height:1" }, `ORDER ${receipt.ref}`),
+        h("p", { style: "color:var(--ink-light-2);font-size:14.5px" }, `Shukriya ${receipt.name}! Your hot parcel (${receipt.count} items · Rs. ${receipt.total}) note is ready. Call us on ${PHONE} so we put it straight on the tawa!`),
+        h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE} Now`),
+        h("button", { type: "button", class: "btn btn-ghost-light" }, "Done")
+      ]);
+      box.querySelector("button").addEventListener("click", closeBag);
+      bagBody.appendChild(box);
+      animateConfirmCard(box);
+      return;
+    }
+
+    if (state.bag.length === 0) {
+      const browse = h("a", { class: "btn btn-mirch", href: "#/menu" }, "Browse Full Menu");
+      browse.addEventListener("click", closeBag);
+      bagBody.appendChild(h("div", { style: "padding:48px 0;display:flex;flex-direction:column;gap:16px" }, [
+        h("p", { style: "color:var(--ink-light-2)" }, "Abhi order bag khali hai! Garama-garam siddu, paranthas, momos, maggi ya kulhad chai add karo."),
+        browse,
+        h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call to Order · ${PHONE}`)
+      ]));
+      return;
+    }
+
+    const list = h("div", { style: "flex:1 1 auto;padding:8px 0" });
+    state.bag.forEach((item) => {
+      const dec = h("button", { type: "button", "aria-label": `Remove one ${item.name}` }, "−");
+      const inc = h("button", { type: "button", "aria-label": `Add one ${item.name}` }, "+");
+      dec.addEventListener("click", () => { changeQty(item.slug, -1); renderBag(); });
+      inc.addEventListener("click", () => { changeQty(item.slug, 1); renderBag(); });
+      list.appendChild(h("div", { class: "bag-item" }, [
+        h("img", { class: "bag-thumb", src: item.img, alt: item.name, referrerpolicy: "no-referrer" }),
+        h("div", { style: "display:flex;flex-direction:column;gap:4px" }, [
+          h("strong", { style: "font-family:var(--font-display);font-size:21px;font-weight:800;text-transform:uppercase;line-height:1" }, item.name),
+          h("span", { class: "tnum", style: "font-size:14px;font-weight:700;color:var(--haldi)" }, `Rs. ${item.price * item.qty}`)
+        ]),
+        h("div", { class: "inline-stepper tnum" }, [dec, h("span", {}, String(item.qty)), inc])
+      ]));
+    });
+
+    const total = state.bag.reduce((s, i) => s + i.price * i.qty, 0);
+    const count = state.bag.reduce((s, i) => s + i.qty, 0);
+    const nameIn = h("input", { class: "field-input", type: "text", placeholder: "Your Name", required: "true" });
+    const phoneIn = h("input", { class: "field-input", type: "tel", placeholder: "Your Phone Number", required: "true" });
+    const noteIn = h("textarea", { class: "field-input", style: "min-height:60px;resize:vertical", placeholder: "Extra teekha chutney, fried momos, extra makkhan..." });
+    const errP = h("p", { class: "err-msg", hidden: true }, "Please enter your name and phone number.");
+
+    const form = h("form", { style: "margin-top:16px;padding-top:16px;border-top:var(--rule-dark);display:flex;flex-direction:column;gap:12px" }, [
+      h("div", { style: "display:flex;justify-content:space-between;align-items:baseline" }, [
+        h("span", { style: "font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-light-2)" }, "Total Payable"),
+        h("strong", { class: "tnum", style: "font-family:var(--font-display);font-size:34px;font-weight:800;color:var(--haldi);line-height:1" }, `Rs. ${total}`)
+      ]),
+      nameIn,
+      phoneIn,
+      noteIn,
+      errP,
+      h("button", { type: "submit", class: "btn btn-mirch tnum" }, `Confirm Order · Rs. ${total}`),
+      h("a", { class: "btn btn-ghost-light tnum", href: PHONE_TEL }, `Direct Call · ${PHONE}`)
+    ]);
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!nameIn.value.trim() || phoneIn.value.replace(/\D/g, "").length < 8) {
+        errP.hidden = false;
+        return;
+      }
+      const r = { ref: `#GFJ-${Math.floor(1000 + Math.random() * 8999)}`, name: nameIn.value.trim(), count, total };
+      state.bag = [];
+      syncAllBagUI();
+      renderBag(r);
+    });
+
+    bagBody.append(list, form);
+  }
+
+  function openBag() {
+    renderBag();
+    bagBackdrop.hidden = false;
+    document.documentElement.style.overflow = "hidden";
+    animateDrawerOpen(bagBackdrop, bagDrawer);
+    document.getElementById("bag-close-btn").focus();
+  }
+
+  function closeBag() {
+    if (bagBackdrop.hidden) return;
+    animateDrawerClose(bagBackdrop, bagDrawer, () => {
+      bagBackdrop.hidden = true;
+      document.documentElement.style.overflow = "";
+    });
+  }
+
+  document.getElementById("bag-open-btn").addEventListener("click", openBag);
+  document.getElementById("floating-bag-btn").addEventListener("click", openBag);
+  document.getElementById("bag-close-btn").addEventListener("click", closeBag);
+  bagBackdrop.addEventListener("click", (e) => { if (e.target === bagBackdrop) closeBag(); });
+
+  /* ---------- Cards ---------- */
+  function foodCard(d) {
+    return h("article", { class: "food-card" }, [
+      h("a", { class: "food-card-img", href: `#/dish/${d.slug}`, "aria-label": d.name },
+        photoBox(d.img, d.alt, d.name)
+      ),
+      h("div", { class: "food-card-body" }, [
+        h("div", { class: "food-meta-line" }, [
+          h("span", { class: "veg-mark", "aria-label": "Pure Vegetarian" }),
+          h("span", { class: d.hot ? "food-meta-hot" : "" }, d.tag)
+        ]),
+        h("div", { class: "food-title-row" }, [
+          h("h3", { class: "food-name" }, h("a", { href: `#/dish/${d.slug}` }, d.name)),
+          h("span", { class: "food-price tnum" }, `Rs. ${d.price}`)
+        ]),
+        h("p", { class: "food-desc" }, d.short),
+        h("div", { class: "food-foot" }, [
+          h("a", { class: "details-link", href: `#/dish/${d.slug}` }, "Details →"),
+          bagSlot(d.slug, "+ Add")
+        ])
+      ])
+    ]);
+  }
+
+  function comboCard(c) {
+    return h("article", { class: "combo-card" }, [
+      h("div", { class: "combo-img" }, photoBox(c.img, c.name, c.name)),
+      h("div", { class: "combo-body" }, [
+        h("p", { class: "combo-kicker" }, c.kicker),
+        h("h3", { class: "combo-title" }, c.name),
+        h("p", { class: "combo-items" }, c.items),
+        h("div", { class: "combo-foot" }, [
+          h("div", { class: "combo-pricing tnum" }, [
+            h("span", { class: "combo-price" }, `Rs. ${c.price}`),
+            h("span", { class: "combo-mrp" }, `Rs. ${c.mrp}`)
+          ]),
+          bagSlot(c.slug, "Add Combo")
+        ])
+      ])
+    ]);
+  }
+
+  function buildMarquee() {
+    const items = [
+      "Himachali Ghee Siddu",
+      "Tandoori Aloo Parantha",
+      "Steamed & Crispy Momos",
+      "Cholle & Butter Naan",
+      "Pahadi Masala Maggi",
+      "Kulhad Masala Chai",
+      `Call ${PHONE}`
+    ];
+    const makeGroup = () => h("div", { class: "marquee-group" },
+      items.flatMap((t) => [h("span", { class: "tnum" }, t), h("span", { class: "marquee-sep", "aria-hidden": "true" }, "✦")])
+    );
+    return h("div", { class: "marquee-band", "aria-hidden": "true" },
+      h("div", { class: "marquee-track" }, [makeGroup(), makeGroup()])
+    );
+  }
+
+  function buildCallBanner() {
+    const copyBtn = h("button", { type: "button", class: "btn btn-ghost-dark tnum" }, "Copy Number");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(PHONE);
+        copyBtn.textContent = "Copied!";
+        showToast(`Phone ${PHONE} copied!`);
+      } catch {
+        showToast(`Call ${PHONE}`);
+      }
+    });
+
+    return h("section", { class: "call-banner", "aria-label": "Direct order phone number" },
+      h("div", { class: "container call-banner-inner" }, [
+        h("div", {}, [
+          h("p", { style: "font-size:13px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:6px" }, "Bhukh lagi hai? Sidha phone ghumao — 8 AM to 10:30 PM"),
+          h("a", { class: "call-big-num tnum", href: PHONE_TEL }, PHONE)
+        ]),
+        h("div", { class: "call-banner-btns" }, [
+          h("a", { class: "btn btn-dark tnum", href: PHONE_TEL }, `Call ${PHONE}`),
+          copyBtn
+        ])
+      ])
+    );
+  }
+
+  /* ---------- HOME PAGE ---------- */
+  function renderHome() {
+    const page = h("div", { "data-route": "home" });
+
+    // 1. Sizzling Hero
+    const hero = h("section", { class: "hero" },
+      h("div", { class: "container hero-grid" }, [
+        h("div", { class: "hero-copy" }, [
+          h("p", { class: "hero-kicker" }, "Pure Veg Mountain Dhaba · Open Daily 8 AM – 10:30 PM"),
+          h("h1", { class: "hero-title" }, [
+            "Garama-Garam.",
+            h("br"),
+            h("span", { class: "script-inline" }, "Chatpata "),
+            h("span", { class: "accent" }, "Swad.")
+          ]),
+          h("p", { class: "hero-sub" }, "Asli desi-ghee Himachali siddu, makkhan wale paranthas, teekhi red-chutney momos, Punjabi cholle naan, pahadi masala maggi aur mitti ke kulhad wali kadak chai — sab seedha garma-garam aapke liye."),
+          h("div", { class: "hero-actions" }, [
+            h("a", { class: "btn btn-mirch", href: "#/menu" }, "Order Now →"),
+            h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE}`)
+          ]),
+          h("div", { class: "hero-highlights tnum" }, [
+            h("div", { class: "hero-stat" }, [h("strong", {}, "Rs. 35"), h("span", {}, "Kulhad Chai se shuru")]),
+            h("div", { class: "hero-stat" }, [h("strong", {}, "100%"), h("span", {}, "Pure Veg · Desi Ghee")]),
+            h("div", { class: "hero-stat" }, [h("strong", {}, "20 Min"), h("span", {}, "Fresh Hot Parcel")])
+          ])
+        ]),
+        h("div", { class: "hero-visual-stack" }, [
+          h("a", { class: "hero-shot hero-shot--main", href: "#/dish/himachali-ghee-siddu" }, [
+            h("img", { src: PHOTOS.siddu, alt: "Himachali Ghee Siddu", referrerpolicy: "no-referrer" }),
+            h("div", { class: "hero-shot-scrim" }, [
+              h("span", { class: "hero-shot-name" }, "Desi Ghee Siddu"),
+              h("span", { class: "hero-shot-price tnum" }, "Rs. 120")
+            ])
+          ]),
+          h("a", { class: "hero-shot", href: "#/dish/steamed-pahadi-momos" }, [
+            h("img", { src: PHOTOS.momos, alt: "Steamed Pahadi Momos", referrerpolicy: "no-referrer" }),
+            h("div", { class: "hero-shot-scrim" }, [
+              h("span", { class: "hero-shot-name" }, "Pahadi Momos"),
+              h("span", { class: "hero-shot-price tnum" }, "Rs. 90")
+            ])
+          ]),
+          h("a", { class: "hero-shot", href: "#/dish/kulhad-masala-chai" }, [
+            h("img", { src: PHOTOS.chai, alt: "Kulhad Masala Chai", referrerpolicy: "no-referrer" }),
+            h("div", { class: "hero-shot-scrim" }, [
+              h("span", { class: "hero-shot-name" }, "Kulhad Chai"),
+              h("span", { class: "hero-shot-price tnum" }, "Rs. 35")
+            ])
+          ])
+        ])
+      ])
+    );
+
+    // 2. Infinite Marquee
+    const marquee = buildMarquee();
+
+    // 3. Popular Menu Section (Bright Ivory for contrast pop!)
+    const menuSec = h("section", { class: "menu-sec" });
+    const menuWrap = h("div", { class: "container" });
+    const tabs = h("div", { class: "tab-strip", role: "group", "aria-label": "Filter dhaba dishes" });
+    const grid = h("div", { class: "food-grid" });
+    const cats = ["ALL", "SIDDU & MOMOS", "PARANTHA & NAAN", "MAGGI & CHAI"];
+    const homeItems = DISHES.slice(0, 6);
+
+    function drawHomeMenu(anim = false) {
+      grid.innerHTML = "";
+      const list = state.homeCat === "ALL" ? homeItems : DISHES.filter((d) => d.category === state.homeCat);
+      list.forEach((d) => grid.appendChild(foodCard(d)));
+      tabs.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.cat === state.homeCat ? "true" : "false"));
+      if (anim) animateDishFilterCards(grid);
+    }
+
+    cats.forEach((c) => {
+      const btn = h("button", { type: "button", class: "tab-btn", "data-cat": c, "aria-pressed": c === state.homeCat ? "true" : "false" }, c);
+      btn.addEventListener("click", () => { state.homeCat = c; drawHomeMenu(true); });
+      tabs.appendChild(btn);
+    });
+    drawHomeMenu(false);
+
+    menuWrap.append(
+      h("div", { class: "sec-top" }, [
+        h("div", {}, [
+          h("span", { class: "script-tag script-tag--mirch" }, "garma-garam seedha tawa se"),
+          h("h2", { class: "display-h2" }, "Asli Dhaba Favorites"),
+          h("p", { class: "sec-sub" }, "Siddu, paranthas, momos, cholle naan, maggi aur chai — click + Add to build your hot parcel instantly.")
+        ]),
+        h("a", { class: "btn btn-dark", href: "#/menu" }, `View All ${DISHES.length} Dishes →`)
+      ]),
+      h("div", { class: "menu-controls" }, [tabs]),
+      grid
+    );
+    menuSec.appendChild(menuWrap);
+
+    // 4. Value Combos
+    const comboSec = h("section", { class: "combo-sec" },
+      h("div", { class: "container" }, [
+        h("div", { class: "sec-top" }, [
+          h("div", {}, [
+            h("span", { class: "script-tag" }, "zyada swad · bachat pakki"),
+            h("h2", { class: "display-h2" }, "Chatpate Value Combos")
+          ]),
+          h("a", { class: "btn btn-ghost-light", href: "#/combos" }, "See All Combos →")
+        ]),
+        h("div", { class: "combo-grid" }, COMBOS.map(comboCard))
+      ])
+    );
+
+    // 5. Chai & Tadka Spotlight Split
+    const chaiSpot = h("section", { class: "chai-spotlight" },
+      h("div", { class: "chai-spot-grid" }, [
+        photoBox(PHOTOS.chai, "Frothy adrak elaichi kulhad masala chai next to brass kettle", "Kulhad Chai", "chai-spot-photo"),
+        h("div", { class: "chai-spot-copy" }, [
+          h("span", { class: "script-tag" }, "mitti ki khushboo · full kadak"),
+          h("h2", { class: "display-h2", style: "color:#FFFFFF" }, "Chai Ho Toh Aisi!"),
+          h("p", { style: "max-width:44ch;font-size:16px;color:rgba(255,255,255,0.9)" }, "Pittal ki patili mein ubli fresh adrak-elaichi wali chai, thandi malai lassi, aur nimbu pudina shikanji — har meal ka best saathi."),
+          h("div", { class: "chai-spot-list" }, CHAI_BAR.slice(0, 4).map((b) =>
+            h("div", { class: "chai-spot-item" }, [h("span", {}, b.name), h("span", { class: "tnum" }, `Rs. ${b.price}`)])
+          )),
+          h("a", { class: "btn btn-haldi", href: "#/chai" }, "Explore Chai Bar →")
+        ])
+      ])
+    );
+
+    // 6. Craving Gallery
+    const gallerySec = h("section", { class: "gallery-sec" },
+      h("div", { class: "container" }, [
+        h("div", { class: "sec-top" }, [
+          h("div", {}, [
+            h("span", { class: "script-tag" }, "dekhte hi bhukh lag jaye"),
+            h("h2", { class: "display-h2" }, "Fresh From Our Kitchen")
+          ]),
+          h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE}`)
+        ]),
+        h("div", { class: "gallery-grid" }, [
+          ["himachali-ghee-siddu", PHOTOS.siddu, "Desi Ghee Siddu", "Rs. 120"],
+          ["tandoori-aloo-parantha", PHOTOS.parantha, "Aloo Parantha", "Rs. 80"],
+          ["steamed-pahadi-momos", PHOTOS.momos, "Pahadi Momos", "Rs. 90"],
+          ["dhaba-cholle-butter-naan", PHOTOS.cholleNaan, "Cholle & Naan", "Rs. 140"],
+          ["pahadi-masala-maggi", PHOTOS.maggi, "Masala Maggi", "Rs. 70"],
+          ["kulhad-masala-chai", PHOTOS.chai, "Kulhad Chai", "Rs. 35"]
+        ].map(([slug, img, name, price]) =>
+          h("a", { class: "gallery-tile", href: `#/dish/${slug}` }, [
+            h("img", { src: img, alt: name, referrerpolicy: "no-referrer" }),
+            h("div", { class: "gallery-cap" }, [h("strong", {}, name), h("span", { class: "tnum" }, price)])
+          ])
+        ))
+      ])
+    );
+
+    page.append(hero, marquee, menuSec, comboSec, chaiSpot, gallerySec, buildCallBanner());
+    return page;
+  }
+
+  /* ---------- MENU PAGE ---------- */
+  function renderMenuPage() {
+    const page = h("div", { "data-route": "menu" });
+    const tabs = h("div", { class: "tab-strip" });
+    const search = h("input", { class: "search-input", type: "search", placeholder: "Search siddu, parantha, momos, naan, maggi...", value: state.menuSearch, "aria-label": "Search menu" });
+    const grid = h("div", { class: "food-grid" });
+    const cats = ["ALL", "SIDDU & MOMOS", "PARANTHA & NAAN", "MAGGI & CHAI"];
+
+    function draw(anim = false) {
+      grid.innerHTML = "";
+      const q = state.menuSearch.trim().toLowerCase();
+      const filtered = DISHES.filter((d) =>
+        (state.menuCat === "ALL" || d.category === state.menuCat) &&
+        (!q || `${d.name} ${d.short} ${d.tag} ${d.category}`.toLowerCase().includes(q))
+      );
+      if (!filtered.length) {
+        grid.appendChild(h("p", { style: "padding:32px 0;color:var(--ink-dark-2);font-weight:600" }, "Koi dish nahi mili — search clear karke dubara dekho!"));
+      } else {
+        filtered.forEach((d) => grid.appendChild(foodCard(d)));
+      }
+      tabs.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.cat === state.menuCat ? "true" : "false"));
+      if (anim) animateDishFilterCards(grid);
+    }
+
+    cats.forEach((c) => {
+      const btn = h("button", { type: "button", class: "tab-btn", "data-cat": c, "aria-pressed": c === state.menuCat ? "true" : "false" }, c);
+      btn.addEventListener("click", () => { state.menuCat = c; draw(true); });
+      tabs.appendChild(btn);
+    });
+    search.addEventListener("input", () => { state.menuSearch = search.value; draw(false); });
+    draw(false);
+
+    page.append(
+      h("section", { class: "page-hero" }, h("div", { class: "container page-hero-inner" }, [
+        h("span", { class: "script-tag" }, "garma-garam · 100% pure veg"),
+        h("h1", { class: "display-h2", style: "color:#FFFFFF" }, "Full Dhaba Menu"),
+        h("p", { style: "color:var(--ink-light-2)" }, `Siddu, paranthas, momos, cholle naan, masala maggi & chai — add straight to your order bag or call ${PHONE}.`)
+      ])),
+      h("section", { class: "menu-sec" }, h("div", { class: "container" }, [
+        h("div", { class: "menu-controls" }, [tabs, search]),
+        grid
+      ])),
+      buildCallBanner()
+    );
+    return page;
+  }
+
+  /* ---------- COMBOS PAGE ---------- */
+  function renderCombosPage() {
+    const page = h("div", { "data-route": "combos" });
+    page.append(
+      h("section", { class: "page-hero" }, h("div", { class: "container page-hero-inner" }, [
+        h("span", { class: "script-tag" }, "budget friendly · pet bhar khana"),
+        h("h1", { class: "display-h2", style: "color:#FFFFFF" }, "Value Combo Deals"),
+        h("p", { style: "color:var(--ink-light-2)" }, "Doston ke saath ya solo craving ke liye — best combinations sidhe save karke order karo.")
+      ])),
+      h("section", { class: "combo-sec" }, h("div", { class: "container combo-grid" }, COMBOS.map(comboCard))),
+      buildCallBanner()
+    );
+    return page;
+  }
+
+  /* ---------- CHAI BAR PAGE ---------- */
+  function renderChaiPage() {
+    const page = h("div", { "data-route": "chai" });
+    page.append(
+      h("section", { class: "page-hero" }, h("div", { class: "container page-hero-inner" }, [
+        h("span", { class: "script-tag" }, "adrak · elaichi · thandi lassi"),
+        h("h1", { class: "display-h2", style: "color:#FFFFFF" }, "Chai & Thanda Bar"),
+        h("p", { style: "color:var(--ink-light-2)" }, "Subah ki pehli kulhad chai se lekar dophar ki thick malai lassi aur chatpati shikanji tak.")
+      ])),
+      h("section", { class: "chai-list-sec" }, h("div", { class: "container chai-list-grid" }, [
+        photoBox(PHOTOS.chai, "Kulhad masala chai poured hot", "Kulhad Chai", "chai-side-photo"),
+        h("div", {}, CHAI_BAR.map((b) =>
+          h("div", { class: "chai-list-row" }, [
+            h("div", { class: "chai-list-top" }, [
+              h("h2", { class: "chai-list-name" }, b.name),
+              h("div", { style: "display:flex;align-items:center;gap:14px" }, [
+                h("span", { class: "food-price tnum" }, `Rs. ${b.price}`),
+                bagSlot(b.slug, "+ Add")
+              ])
+            ]),
+            h("p", { style: "font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--mirch)" }, b.style),
+            h("p", { style: "font-size:14.5px;color:var(--ink-dark-2)" }, b.notes)
+          ])
+        ))
+      ])),
+      buildCallBanner()
+    );
+    return page;
+  }
+
+  /* ---------- DISH DETAIL PAGE ---------- */
+  function renderDishPage(slug) {
+    const d = DISHES.find((x) => x.slug === slug) || DISHES[0];
+    const page = h("div", { "data-route": "dish" });
+    page.append(
+      h("section", { class: "pdp-sec" }, h("div", { class: "container" }, [
+        h("a", { class: "details-link", href: "#/menu", style: "display:inline-block;margin-bottom:20px" }, "← Back to Menu"),
+        h("div", { class: "pdp-card" }, [
+          photoBox(d.img, d.alt, d.name, "pdp-photo"),
+          h("div", { class: "pdp-panel" }, [
+            h("div", { style: "display:flex;flex-direction:column;gap:12px" }, [
+              h("div", { class: "food-meta-line" }, [h("span", { class: "veg-mark" }), h("span", { class: "food-meta-hot" }, d.tag)]),
+              h("h1", { class: "pdp-title" }, d.name),
+              h("p", { class: "pdp-price tnum" }, `Rs. ${d.price}`),
+              h("p", { style: "font-size:16px;color:var(--ink-dark-2)" }, d.details)
+            ]),
+            h("div", { style: "display:flex;flex-direction:column;gap:18px" }, [
+              h("ul", { class: "pdp-points" }, d.points.map((pt) => h("li", {}, pt))),
+              h("p", { style: "font-size:13.5px;font-weight:700;color:var(--ink-dark)" }, `Best With: ${d.pair}`),
+              h("div", { style: "display:flex;flex-wrap:wrap;gap:12px;align-items:center" }, [
+                bagSlot(d.slug, `Add to Order · Rs. ${d.price}`),
+                h("a", { class: "btn btn-dark tnum", href: PHONE_TEL }, `Call ${PHONE}`)
+              ])
+            ])
+          ])
+        ])
+      ])),
+      buildCallBanner()
+    );
+    return page;
+  }
+
+  /* ---------- STORY PAGE ---------- */
+  function renderStoryPage() {
+    const page = h("div", { "data-route": "story" });
+    const pillars = [
+      { img: PHOTOS.siddu, t: "Desi Ghee Siddu", body: "Freshly steamed soft walnut-stuffed Himachali siddu topped generously with pure hot desi ghee and two signature chutneys." },
+      { img: PHOTOS.parantha, t: "Asli Tawa Taste", body: "Golden flaky whole-wheat aloo & paneer paranthas rolled fresh with white makkhan, thanda dahi & ghar ka achaar." },
+      { img: PHOTOS.chai, t: "Kadak Kulhad Chai", body: "Brass-kettle ginger & green cardamom chai simmering from morning till night for that real mountain dhaba warmth." }
+    ];
+    page.append(
+      h("section", { class: "page-hero" }, h("div", { class: "container page-hero-inner" }, [
+        h("span", { class: "script-tag" }, "simple, chatpata & dil se"),
+        h("h1", { class: "display-h2", style: "color:#FFFFFF" }, "Guleria Food Junction"),
+        h("p", { style: "color:var(--ink-light-2)" }, "Pahadi comfort aur North Indian tadke ka perfect adda — jahan har dish fresh banti hai aur har cup chai garma-garam milti hai.")
+      ])),
+      h("section", { class: "story-sec" }, h("div", { class: "container story-grid" }, pillars.map((p) =>
+        h("article", { class: "story-pillar" }, [
+          photoBox(p.img, p.t, p.t, "story-pillar-img"),
+          h("div", { class: "story-pillar-body" }, [
+            h("h3", {}, p.t),
+            h("p", { style: "font-size:14.5px;color:var(--ink-dark-2)" }, p.body)
+          ])
+        ])
+      ))),
+      buildCallBanner()
+    );
+    return page;
+  }
+
+  /* ---------- CONTACT PAGE ---------- */
+  function renderContactPage() {
+    const page = h("div", { "data-route": "contact" });
+    const times = ["9:00 AM", "12:30 PM", "4:30 PM", "7:00 PM", "8:30 PM"];
+    let selectedTime = "7:00 PM";
+
+    const formPanel = h("div", { class: "form-panel" });
+    const nameIn = h("input", { class: "field-input", type: "text", required: "true", placeholder: "Your Name" });
+    const phoneIn = h("input", { class: "field-input", type: "tel", required: "true", placeholder: "10-digit Mobile Number" });
+    const sizeIn = h("select", { class: "field-input" }, ["1–2 People", "3–4 People", "5–8 People", "Bulk Parcel (10+)"].map((v) => h("option", { value: v }, v)));
+    const todayIso = new Date().toISOString().split("T")[0];
+    const dateIn = h("input", { class: "field-input", type: "date", value: todayIso, min: todayIso });
+    const notesIn = h("textarea", { class: "field-input", style: "min-height:92px;resize:vertical", placeholder: "e.g. 4 Siddu, 6 Aloo Paranthas, 3 plates Momos, 8 Kulhad Chai..." });
+    const errP = h("p", { class: "err-msg", hidden: true }, "Please enter your name and mobile number.");
+
+    const slots = h("div", { class: "slot-row", role: "group", "aria-label": "Preferred time" });
+    times.forEach((t) => {
+      const b = h("button", { type: "button", class: "slot-btn tnum", "aria-pressed": t === selectedTime ? "true" : "false" }, t);
+      b.addEventListener("click", () => {
+        selectedTime = t;
+        slots.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.textContent === t ? "true" : "false"));
+      });
+      slots.appendChild(b);
+    });
+
+    const form = h("form", { novalidate: "true", style: "display:flex;flex-direction:column;gap:18px" }, [
+      h("h2", { class: "display-h2", style: "font-size:36px;color:var(--ink-dark)" }, "Advance Parcel / Group Order"),
+      h("div", { class: "field-grid field-grid--2" }, [
+        h("div", {}, [h("label", { class: "field-label" }, "Your Name"), nameIn]),
+        h("div", {}, [h("label", { class: "field-label" }, "Mobile Number"), phoneIn])
+      ]),
+      h("div", { class: "field-grid field-grid--2" }, [
+        h("div", {}, [h("label", { class: "field-label" }, "Date"), dateIn]),
+        h("div", {}, [h("label", { class: "field-label" }, "Group Size"), sizeIn])
+      ]),
+      h("div", {}, [h("span", { class: "field-label" }, "Pickup / Dining Time"), slots]),
+      h("div", {}, [h("label", { class: "field-label" }, "Items & Spice Note"), notesIn]),
+      errP,
+      h("button", { type: "submit", class: "btn btn-mirch" }, "Send Request")
+    ]);
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!nameIn.value.trim() || phoneIn.value.replace(/\D/g, "").length < 8) {
+        errP.hidden = false;
+        return;
+      }
+      const ref = `#GFJ-${Math.floor(1000 + Math.random() * 8999)}`;
+      formPanel.innerHTML = "";
+      const done = h("div", { class: "confirm-box" }, [
+        h("p", { style: "color:var(--haldi);font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase" }, `Request ${ref} Saved`),
+        h("h3", { style: "font-family:var(--font-display);font-size:36px;font-weight:800;line-height:1" }, `${dateIn.value} · ${selectedTime}`),
+        h("p", { style: "color:var(--ink-light-2)" }, `Size: ${sizeIn.value}. For instant confirmation call us directly on ${PHONE}.`),
+        h("div", { style: "display:flex;flex-wrap:wrap;gap:12px" }, [
+          h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE}`),
+          h("button", { type: "button", class: "btn btn-ghost-light" }, "New Request")
+        ])
+      ]);
+      done.querySelector("button").addEventListener("click", () => renderCurrentRoute());
+      formPanel.appendChild(done);
+      animateConfirmCard(done);
+    });
+    formPanel.appendChild(form);
+
+    page.append(
+      h("section", { class: "page-hero" }, h("div", { class: "container page-hero-inner" }, [
+        h("span", { class: "script-tag" }, `sidha call karo · ${PHONE}`),
+        h("h1", { class: "display-h2", style: "color:#FFFFFF" }, "Contact & Bulk Orders"),
+        h("p", { style: "color:var(--ink-light-2)" }, "Party parcel, office chai-momos order, ya garama-garam family dinner — call karo ya neeche message chhodo.")
+      ])),
+      h("section", { class: "contact-sec" }, h("div", { class: "container contact-grid" }, [
+        formPanel,
+        h("div", { class: "contact-info-card" }, [
+          photoBox(PHOTOS.siddu, "Guleria Food Junction siddu", "Guleria Food Junction", "contact-info-img"),
+          h("div", { class: "contact-info-body" }, [
+            h("h2", { style: "font-family:var(--font-display);font-size:32px;font-weight:800;text-transform:uppercase;line-height:1" }, "Direct Dhaba Line"),
+            h("dl", { class: "info-dl" }, [
+              h("div", {}, [h("dt", {}, "Phone"), h("dd", { class: "tnum" }, h("a", { href: PHONE_TEL, style: "color:var(--haldi);font-weight:800" }, `+91 ${PHONE}`))]),
+              h("div", {}, [h("dt", {}, "Hours"), h("dd", {}, "Daily · 8:00 AM – 10:30 PM")]),
+              h("div", {}, [h("dt", {}, "Menu"), h("dd", {}, "Siddu, Parantha, Momos, Chai, Naan, Cholle, Maggi")])
+            ]),
+            h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE}`)
+          ])
+        ])
+      ]))
+    );
+    return page;
+  }
+
+  /* ---------- ROUTER ---------- */
+  const mainEl = document.getElementById("main");
+
+  function parseRoute(hash) {
+    const clean = (hash || "#/").replace(/^#/, "").toLowerCase() || "/";
+    if (clean === "/menu") return { key: "menu" };
+    if (clean === "/combos") return { key: "combos" };
+    if (clean === "/chai" || clean === "/cellar") return { key: "chai" };
+    if (clean === "/story") return { key: "story" };
+    if (clean === "/contact" || clean === "/reserve") return { key: "contact" };
+    if (clean.startsWith("/dish/")) return { key: "dish", slug: clean.slice(6) };
+    return { key: "home" };
+  }
+
+  function renderCurrentRoute() {
+    const route = parseRoute(location.hash);
+    document.querySelectorAll("[data-nav]").forEach((a) => {
+      const target = a.getAttribute("data-nav");
+      if (target === route.key || (route.key === "dish" && target === "menu")) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
+    });
+
+    mainEl.innerHTML = "";
+    let view;
+    if (route.key === "menu") view = renderMenuPage();
+    else if (route.key === "combos") view = renderCombosPage();
+    else if (route.key === "chai") view = renderChaiPage();
+    else if (route.key === "story") view = renderStoryPage();
+    else if (route.key === "contact") view = renderContactPage();
+    else if (route.key === "dish") view = renderDishPage(route.slug);
+    else view = renderHome();
+
+    mainEl.appendChild(view);
+    syncAllBagUI();
+    window.scrollTo(0, 0);
+    choreographRoute(view, route.key);
+  }
+
+  window.addEventListener("hashchange", renderCurrentRoute);
+
+  /* Mobile sheet */
+  const menuSheet = document.getElementById("menu-sheet");
+  function openMenu() {
+    menuSheet.hidden = false;
+    document.documentElement.style.overflow = "hidden";
+    animateMenuSheetOpen(menuSheet);
+    document.getElementById("menu-close-btn").focus();
+  }
+  function closeMenu() {
+    if (menuSheet.hidden) return;
+    animateMenuSheetClose(menuSheet, () => {
+      menuSheet.hidden = true;
+      document.documentElement.style.overflow = "";
+    });
+  }
+  document.getElementById("menu-open-btn").addEventListener("click", openMenu);
+  document.getElementById("menu-close-btn").addEventListener("click", closeMenu);
+  menuSheet.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!bagBackdrop.hidden) closeBag();
+      if (!menuSheet.hidden) closeMenu();
+    }
+  });
+
+  initGlobalMotion();
+  renderCurrentRoute();
+})();
+</script>
+</body>
+</html>
