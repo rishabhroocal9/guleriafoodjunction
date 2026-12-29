@@ -1832,13 +1832,289 @@ img {
   transform: translateX(-50%) translateY(0);
 }
 
+/* =====================================================================
+   12. ACCOUNT, LIVE ORDERS & OWNER KITCHEN PANEL
+   ===================================================================== */
+.auth-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(244, 169, 38, 0.45);
+  background: rgba(244, 169, 38, 0.12);
+  color: var(--haldi);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 150ms var(--ease), color 150ms var(--ease);
+}
+
+.auth-chip:hover {
+  background: var(--haldi);
+  color: var(--haldi-ink);
+}
+
+.orders-sec {
+  background: var(--ivory);
+  color: var(--ink-dark);
+  padding: var(--sec-pad) 0;
+  min-height: 58vh;
+}
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.kpi-card {
+  background: var(--tawa);
+  color: var(--ivory);
+  border-radius: 12px;
+  padding: 18px 20px;
+  border: 1px solid rgba(244, 169, 38, 0.2);
+}
+
+.kpi-card span {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-light-2);
+}
+
+.kpi-card strong {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--haldi);
+}
+
+.order-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 900px) {
+  .order-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.order-card {
+  background: #FFFFFF;
+  color: var(--ink-dark);
+  border-radius: 12px;
+  padding: 20px 22px;
+  border: 1px solid rgba(26, 17, 12, 0.12);
+  box-shadow: 0 8px 22px rgba(42, 22, 12, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.order-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.order-ref-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--ink-dark);
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.status-pending, .status-new {
+  background: #FFF1D6;
+  color: #8A5300;
+}
+
+.status-preparing, .status-confirmed {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.status-ready {
+  background: #DCFCE7;
+  color: #166534;
+}
+
+.status-completed {
+  background: #E8E3DC;
+  color: #3F342C;
+}
+
+.status-cancelled {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+.order-items-ul {
+  border-top: var(--rule-light);
+  border-bottom: var(--rule-light);
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.order-items-ul li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.order-note-box {
+  background: var(--ivory);
+  border-left: 3px solid var(--haldi);
+  padding: 8px 12px;
+  font-size: 13.5px;
+  color: var(--ink-dark-2);
+}
+
+.status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mini-btn {
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 5px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1.5px solid rgba(26, 17, 12, 0.22);
+  color: var(--ink-dark);
+  background: #FFFFFF;
+  transition: background 140ms var(--ease), color 140ms var(--ease), border-color 140ms var(--ease);
+}
+
+.mini-btn:hover {
+  background: var(--ink-dark);
+  color: #FFFFFF;
+  border-color: var(--ink-dark);
+}
+
+.mini-btn--active {
+  background: var(--mirch);
+  color: #FFFFFF;
+  border-color: var(--mirch);
+}
+
+.mini-btn--danger {
+  color: #991B1B;
+  border-color: rgba(153, 27, 27, 0.35);
+}
+
+.mini-btn--danger:hover {
+  background: #991B1B;
+  color: #FFFFFF;
+  border-color: #991B1B;
+}
+
+.menu-admin-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-admin-row {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 14px 18px;
+  border: 1px solid rgba(26, 17, 12, 0.1);
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 14px;
+  align-items: center;
+}
+
+@media (max-width: 720px) {
+  .menu-admin-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.menu-price-in {
+  width: 96px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1.5px solid rgba(26, 17, 12, 0.24);
+  border-radius: 6px;
+  background: var(--ivory);
+  color: var(--ink-dark);
+  font-weight: 700;
+}
+
+.sold-out-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 6px;
+  background: #E8E3DC;
+  color: #6B5D52;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.auth-banner {
+  background: rgba(244, 169, 38, 0.12);
+  border: 1px solid rgba(244, 169, 38, 0.35);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  color: var(--ivory);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 @media (max-width: 600px) {
   .brand-mark {
-    font-size: 21px;
+    font-size: 20px;
   }
   .bag-header-btn {
     padding: 0 12px;
     font-size: 11.5px;
+  }
+  .auth-chip {
+    display: none;
   }
 }
 </style>
@@ -1854,9 +2130,11 @@ img {
       <a href="#/menu" data-nav="menu">Menu</a>
       <a href="#/combos" data-nav="combos">Combos</a>
       <a href="#/chai" data-nav="chai">Chai Bar</a>
+      <a href="#/orders" data-nav="orders">Orders</a>
       <a href="#/contact" data-nav="contact">Contact</a>
     </nav>
     <div class="nav-actions">
+      <button type="button" class="auth-chip" id="auth-header-btn">Sign In</button>
       <button type="button" class="menu-toggle-btn" id="menu-open-btn" aria-controls="menu-sheet" aria-expanded="false">Menu</button>
       <button type="button" class="bag-header-btn" id="bag-open-btn">Order Bag <span class="tnum" id="bag-count">(0)</span></button>
     </div>
@@ -1887,6 +2165,7 @@ img {
         <li><a href="#/menu">Full Dhaba Menu <span>→</span></a></li>
         <li><a href="#/combos">Value Combos <span>→</span></a></li>
         <li><a href="#/chai">Chai &amp; Thanda Bar <span>→</span></a></li>
+        <li><a href="#/orders">My Orders / Kitchen Panel <span>→</span></a></li>
         <li><a href="#/story">Our Story <span>→</span></a></li>
         <li><a href="#/contact">Book Parcel / Call <span>→</span></a></li>
       </ul>
@@ -1915,10 +2194,14 @@ img {
     <a href="#/menu">Full Menu</a>
     <a href="#/combos">Value Combos</a>
     <a href="#/chai">Chai Bar</a>
+    <a href="#/orders">My Orders</a>
     <a href="#/story">Our Story</a>
     <a href="#/contact">Contact</a>
   </nav>
-  <a class="btn btn-haldi tnum" href="tel:+918750789340" style="width:100%">Call to Order · 8750789340</a>
+  <div style="display:flex;flex-direction:column;gap:10px">
+    <button type="button" class="btn btn-ghost-light" id="auth-sheet-btn" style="width:100%">Sign In with Google</button>
+    <a class="btn btn-haldi tnum" href="tel:+918750789340" style="width:100%">Call to Order · 8750789340</a>
+  </div>
 </div>
 
 <!-- Slide-Over Order Bag Drawer -->
@@ -1948,6 +2231,28 @@ import {
   animateMenuSheetClose,
   animateConfirmCard
 } from "./src/motion.ts";
+import {
+  auth,
+  onAuthStateChanged,
+  signInWithGoogle,
+  signOutUser
+} from "./src/firebase.ts";
+import {
+  checkIsAdmin,
+  ensureUserProfile,
+  fetchMenuOverrides,
+  fetchUserCart,
+  placeOrder,
+  saveMenuOverride,
+  saveUserCart,
+  subscribeAllBulkRequestsForAdmin,
+  subscribeAllOrdersForAdmin,
+  subscribeMyBulkRequests,
+  subscribeMyOrders,
+  submitBulkRequest,
+  updateBulkRequestStatus,
+  updateOrderStatus
+} from "./src/db.ts";
 
 (() => {
   "use strict";
@@ -2174,8 +2479,122 @@ import {
     homeCat: "ALL",
     menuCat: "ALL",
     menuSearch: "",
-    bag: loadBag()
+    bag: loadBag(),
+    user: null,
+    authReady: false,
+    isAdmin: false,
+    menuOverrides: {},
+    ordersTab: "kitchen",
+    orderFilter: "ALL",
+    adminOrders: [],
+    adminBulk: [],
+    myOrders: [],
+    myBulk: []
   };
+
+  let activeUnsubs = [];
+  function clearActiveUnsubs() {
+    while (activeUnsubs.length) {
+      const fn = activeUnsubs.pop();
+      try { if (typeof fn === "function") fn(); } catch { /* ignore */ }
+    }
+  }
+
+  const basePrices = {};
+  [...DISHES, ...COMBOS, ...CHAI_BAR].forEach((x) => {
+    basePrices[x.slug] = x.price;
+  });
+
+  function isItemAvailable(slug) {
+    const ov = state.menuOverrides[slug];
+    return ov ? ov.available !== false : true;
+  }
+
+  function applyMenuOverrides() {
+    [...DISHES, ...COMBOS, ...CHAI_BAR].forEach((item) => {
+      const ov = state.menuOverrides[item.slug];
+      item.price = ov && Number(ov.price) > 0 ? Number(ov.price) : basePrices[item.slug];
+      item.available = ov ? ov.available !== false : true;
+    });
+    // Re-price any existing cart items to match live prices
+    state.bag = state.bag
+      .filter((i) => isItemAvailable(i.slug))
+      .map((i) => {
+        const cat = findCatalogItem(i.slug);
+        return cat ? { ...i, price: cat.price, name: cat.name } : i;
+      });
+  }
+
+  async function refreshMenuOverrides(rerender = false) {
+    const map = await fetchMenuOverrides();
+    state.menuOverrides = map || {};
+    applyMenuOverrides();
+    if (rerender) renderCurrentRoute();
+    else syncAllBagUI();
+  }
+
+  function shortUserName(user) {
+    if (!user) return "Sign In";
+    const first = (user.displayName || user.email || "Account").trim().split(/\s+/)[0];
+    return first.slice(0, 12);
+  }
+
+  function syncAuthUI() {
+    const headBtn = document.getElementById("auth-header-btn");
+    const sheetBtn = document.getElementById("auth-sheet-btn");
+    if (headBtn) {
+      headBtn.textContent = state.user ? (state.isAdmin ? `Owner · ${shortUserName(state.user)}` : shortUserName(state.user)) : "Sign In";
+      headBtn.title = state.user ? `Signed in as ${state.user.email || state.user.displayName} (click to open orders)` : "Sign in with Google";
+    }
+    if (sheetBtn) {
+      sheetBtn.textContent = state.user ? `Sign Out (${shortUserName(state.user)})` : "Sign In with Google";
+    }
+  }
+
+  async function handleGoogleSignIn() {
+    try {
+      await signInWithGoogle();
+      showToast("Signed in with Google!");
+      return true;
+    } catch (err) {
+      const code = err && err.code ? String(err.code) : "";
+      if (code === "auth/popup-closed-by-user") return false;
+      showToast("Google sign-in could not complete. Try again.");
+      return false;
+    }
+  }
+
+  function formatTimestamp(ts) {
+    if (!ts || typeof ts.toDate !== "function") return "Just now";
+    try {
+      const d = ts.toDate();
+      return d.toLocaleString("en-IN", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+    } catch {
+      return "Just now";
+    }
+  }
+
+  let cartSyncTimer = null;
+  let suppressCloudCartSave = false;
+  let lastSavedCartSig = "";
+
+  function cartSig(items) {
+    return items.map((i) => `${i.slug}:${i.qty}:${i.price}`).sort().join("|");
+  }
+
+  function scheduleCloudCartSave() {
+    if (suppressCloudCartSave || !state.user || !state.user.emailVerified) return;
+    const uid = state.user.uid;
+    const sig = cartSig(state.bag);
+    if (sig === lastSavedCartSig) return;
+    if (cartSyncTimer) clearTimeout(cartSyncTimer);
+    cartSyncTimer = setTimeout(() => {
+      if (!state.user || state.user.uid !== uid) return;
+      const items = state.bag.map((i) => ({ slug: i.slug, name: i.name, qty: i.qty, price: i.price }));
+      lastSavedCartSig = cartSig(items);
+      saveUserCart(uid, items).catch(() => { /* logged inside helper */ });
+    }, 1000);
+  }
 
   function saveBag() {
     try {
@@ -2183,6 +2602,7 @@ import {
     } catch {
       // ignore
     }
+    scheduleCloudCartSave();
   }
 
   function h(tag, attrs = {}, children = []) {
@@ -2275,6 +2695,9 @@ import {
   }
 
   function buildBagControl(slug, addLabel = "+ Add") {
+    if (!isItemAvailable(slug)) {
+      return h("span", { class: "sold-out-label" }, "Sold Out");
+    }
     const qty = getQty(slug);
     if (qty <= 0) {
       const btn = h("button", { type: "button", class: "add-btn" }, addLabel);
@@ -2300,10 +2723,13 @@ import {
   function renderBag(receipt = null) {
     bagBody.innerHTML = "";
     if (receipt) {
+      const trackLink = h("a", { class: "btn btn-mirch", href: "#/orders" }, "Track Live Status →");
+      trackLink.addEventListener("click", closeBag);
       const box = h("div", { class: "confirm-box", style: "margin-top:24px;border:1px solid var(--haldi)" }, [
-        h("p", { style: "font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--haldi)" }, "Order Ready to Confirm"),
+        h("p", { style: "font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--haldi)" }, "Saved to Kitchen Database"),
         h("h3", { class: "tnum", style: "font-family:var(--font-display);font-size:36px;font-weight:800;line-height:1" }, `ORDER ${receipt.ref}`),
-        h("p", { style: "color:var(--ink-light-2);font-size:14.5px" }, `Shukriya ${receipt.name}! Your hot parcel (${receipt.count} items · Rs. ${receipt.total}) note is ready. Call us on ${PHONE} so we put it straight on the tawa!`),
+        h("p", { style: "color:var(--ink-light-2);font-size:14.5px" }, `Shukriya ${receipt.name}! Your live parcel order (${receipt.count} items · Rs. ${receipt.total}) is saved in our kitchen queue. Track updates live or call ${PHONE}!`),
+        trackLink,
         h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE} Now`),
         h("button", { type: "button", class: "btn btn-ghost-light" }, "Done")
       ]);
@@ -2316,9 +2742,12 @@ import {
     if (state.bag.length === 0) {
       const browse = h("a", { class: "btn btn-mirch", href: "#/menu" }, "Browse Full Menu");
       browse.addEventListener("click", closeBag);
-      bagBody.appendChild(h("div", { style: "padding:48px 0;display:flex;flex-direction:column;gap:16px" }, [
+      const ordersLink = h("a", { class: "btn btn-ghost-light", href: "#/orders" }, "View My Live Orders");
+      ordersLink.addEventListener("click", closeBag);
+      bagBody.appendChild(h("div", { style: "padding:48px 0;display:flex;flex-direction:column;gap:14px" }, [
         h("p", { style: "color:var(--ink-light-2)" }, "Abhi order bag khali hai! Garama-garam siddu, paranthas, momos, maggi ya kulhad chai add karo."),
         browse,
+        ordersLink,
         h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call to Order · ${PHONE}`)
       ]));
       return;
@@ -2342,34 +2771,77 @@ import {
 
     const total = state.bag.reduce((s, i) => s + i.price * i.qty, 0);
     const count = state.bag.reduce((s, i) => s + i.qty, 0);
-    const nameIn = h("input", { class: "field-input", type: "text", placeholder: "Your Name", required: "true" });
-    const phoneIn = h("input", { class: "field-input", type: "tel", placeholder: "Your Phone Number", required: "true" });
+    const nameIn = h("input", { class: "field-input", type: "text", placeholder: "Your Name", required: "true", value: state.user?.displayName || "" });
+    const phoneIn = h("input", { class: "field-input", type: "tel", placeholder: "Your Phone Number (10 digits)", required: "true" });
     const noteIn = h("textarea", { class: "field-input", style: "min-height:60px;resize:vertical", placeholder: "Extra teekha chutney, fried momos, extra makkhan..." });
-    const errP = h("p", { class: "err-msg", hidden: true }, "Please enter your name and phone number.");
+    const errP = h("p", { class: "err-msg", hidden: true }, "Please enter your name and valid phone number.");
 
+    if (!state.user) {
+      const signBtn = h("button", { type: "button", class: "btn btn-haldi" }, "Sign In with Google & Order");
+      signBtn.addEventListener("click", async () => {
+        const ok = await handleGoogleSignIn();
+        if (ok) renderBag();
+      });
+      const guestPanel = h("div", { style: "margin-top:16px;padding-top:16px;border-top:var(--rule-dark);display:flex;flex-direction:column;gap:12px" }, [
+        h("div", { style: "display:flex;justify-content:space-between;align-items:baseline" }, [
+          h("span", { style: "font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-light-2)" }, "Total Payable"),
+          h("strong", { class: "tnum", style: "font-family:var(--font-display);font-size:34px;font-weight:800;color:var(--haldi);line-height:1" }, `Rs. ${total}`)
+        ]),
+        h("div", { class: "auth-banner" }, [
+          h("strong", { style: "color:var(--haldi);font-size:12px;letter-spacing:0.06em;text-transform:uppercase" }, "Live Order Tracking"),
+          h("span", {}, "Google se sign in karo taaki aapka order seedha kitchen database mein save ho aur live status dikhe.")
+        ]),
+        signBtn,
+        h("a", { class: "btn btn-ghost-light tnum", href: PHONE_TEL }, `Or Direct Call · ${PHONE}`)
+      ]);
+      bagBody.append(list, guestPanel);
+      return;
+    }
+
+    const submitBtn = h("button", { type: "submit", class: "btn btn-mirch tnum" }, `Place Live Order · Rs. ${total}`);
     const form = h("form", { style: "margin-top:16px;padding-top:16px;border-top:var(--rule-dark);display:flex;flex-direction:column;gap:12px" }, [
       h("div", { style: "display:flex;justify-content:space-between;align-items:baseline" }, [
         h("span", { style: "font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-light-2)" }, "Total Payable"),
         h("strong", { class: "tnum", style: "font-family:var(--font-display);font-size:34px;font-weight:800;color:var(--haldi);line-height:1" }, `Rs. ${total}`)
       ]),
+      h("p", { style: "font-size:12px;color:var(--ink-light-2)" }, `Ordering as: ${state.user.email || state.user.displayName}`),
       nameIn,
       phoneIn,
       noteIn,
       errP,
-      h("button", { type: "submit", class: "btn btn-mirch tnum" }, `Confirm Order · Rs. ${total}`),
+      submitBtn,
       h("a", { class: "btn btn-ghost-light tnum", href: PHONE_TEL }, `Direct Call · ${PHONE}`)
     ]);
 
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      if (!nameIn.value.trim() || phoneIn.value.replace(/\D/g, "").length < 8) {
+      errP.hidden = true;
+      const cleanName = nameIn.value.trim();
+      const cleanPhone = phoneIn.value.trim();
+      if (!cleanName || cleanPhone.replace(/\D/g, "").length < 8) {
+        errP.textContent = "Please enter your name and valid phone number.";
         errP.hidden = false;
         return;
       }
-      const r = { ref: `#GFJ-${Math.floor(1000 + Math.random() * 8999)}`, name: nameIn.value.trim(), count, total };
-      state.bag = [];
-      syncAllBagUI();
-      renderBag(r);
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Saving Order...";
+      try {
+        const res = await placeOrder({
+          customerName: cleanName,
+          customerPhone: cleanPhone,
+          note: noteIn.value.trim(),
+          items: state.bag.map((i) => ({ slug: i.slug, name: i.name, qty: i.qty, price: i.price }))
+        });
+        state.bag = [];
+        syncAllBagUI();
+        renderBag({ ref: res.orderRef, name: cleanName, count: res.itemCount, total: res.totalAmount });
+        showToast(`Order ${res.orderRef} sent to kitchen!`);
+      } catch (err) {
+        errP.textContent = (err && err.message && !err.message.startsWith("{")) ? err.message : "Could not save order. Please try again or call us.";
+        errP.hidden = false;
+        submitBtn.disabled = false;
+        submitBtn.textContent = `Place Live Order · Rs. ${total}`;
+      }
     });
 
     bagBody.append(list, form);
@@ -2824,29 +3296,59 @@ import {
       h("div", {}, [h("span", { class: "field-label" }, "Pickup / Dining Time"), slots]),
       h("div", {}, [h("label", { class: "field-label" }, "Items & Spice Note"), notesIn]),
       errP,
-      h("button", { type: "submit", class: "btn btn-mirch" }, "Send Request")
+      state.user
+        ? h("button", { type: "submit", class: "btn btn-mirch" }, "Send Live Request")
+        : h("button", { type: "submit", class: "btn btn-mirch" }, "Sign In & Send Request")
     ]);
 
-    form.addEventListener("submit", (e) => {
+    if (state.user?.displayName) nameIn.value = state.user.displayName;
+
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      if (!nameIn.value.trim() || phoneIn.value.replace(/\D/g, "").length < 8) {
+      errP.hidden = true;
+      if (!state.user) {
+        const ok = await handleGoogleSignIn();
+        if (!ok) return;
+      }
+      const cleanName = nameIn.value.trim();
+      const cleanPhone = phoneIn.value.trim();
+      if (!cleanName || cleanPhone.replace(/\D/g, "").length < 8) {
+        errP.textContent = "Please enter your name and valid mobile number.";
         errP.hidden = false;
         return;
       }
-      const ref = `#GFJ-${Math.floor(1000 + Math.random() * 8999)}`;
-      formPanel.innerHTML = "";
-      const done = h("div", { class: "confirm-box" }, [
-        h("p", { style: "color:var(--haldi);font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase" }, `Request ${ref} Saved`),
-        h("h3", { style: "font-family:var(--font-display);font-size:36px;font-weight:800;line-height:1" }, `${dateIn.value} · ${selectedTime}`),
-        h("p", { style: "color:var(--ink-light-2)" }, `Size: ${sizeIn.value}. For instant confirmation call us directly on ${PHONE}.`),
-        h("div", { style: "display:flex;flex-wrap:wrap;gap:12px" }, [
-          h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE}`),
-          h("button", { type: "button", class: "btn btn-ghost-light" }, "New Request")
-        ])
-      ]);
-      done.querySelector("button").addEventListener("click", () => renderCurrentRoute());
-      formPanel.appendChild(done);
-      animateConfirmCard(done);
+      const btn = form.querySelector("button[type='submit']");
+      btn.disabled = true;
+      btn.textContent = "Saving Request...";
+      try {
+        const saved = await submitBulkRequest({
+          customerName: cleanName,
+          customerPhone: cleanPhone,
+          date: dateIn.value,
+          timeSlot: selectedTime,
+          groupSize: sizeIn.value,
+          notes: notesIn.value.trim()
+        });
+        formPanel.innerHTML = "";
+        const done = h("div", { class: "confirm-box" }, [
+          h("p", { style: "color:var(--haldi);font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase" }, `Saved in Database · ${saved.requestRef}`),
+          h("h3", { style: "font-family:var(--font-display);font-size:36px;font-weight:800;line-height:1" }, `${dateIn.value} · ${selectedTime}`),
+          h("p", { style: "color:var(--ink-light-2)" }, `Size: ${sizeIn.value}. Request saved! For instant confirmation call us on ${PHONE}.`),
+          h("div", { style: "display:flex;flex-wrap:wrap;gap:12px" }, [
+            h("a", { class: "btn btn-mirch", href: "#/orders" }, "View My Requests →"),
+            h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE}`),
+            h("button", { type: "button", class: "btn btn-ghost-light" }, "New Request")
+          ])
+        ]);
+        done.querySelector("button").addEventListener("click", () => renderCurrentRoute());
+        formPanel.appendChild(done);
+        animateConfirmCard(done);
+      } catch (err) {
+        errP.textContent = (err && err.message && !err.message.startsWith("{")) ? err.message : "Could not save request. Please try again.";
+        errP.hidden = false;
+        btn.disabled = false;
+        btn.textContent = "Send Live Request";
+      }
     });
     formPanel.appendChild(form);
 
@@ -2875,6 +3377,310 @@ import {
     return page;
   }
 
+  /* ---------- LIVE ORDERS & OWNER KITCHEN PANEL ---------- */
+  function statusLabel(st) {
+    if (st === "pending") return "Pending";
+    if (st === "preparing") return "Preparing";
+    if (st === "ready") return "Ready";
+    if (st === "completed") return "Completed";
+    if (st === "cancelled") return "Cancelled";
+    if (st === "new") return "New";
+    if (st === "confirmed") return "Confirmed";
+    return st;
+  }
+
+  function buildOrderCard(o, isAdminView) {
+    const itemsUl = h("ul", { class: "order-items-ul" }, (o.items || []).map((it) =>
+      h("li", {}, [
+        h("span", {}, `${it.qty}× ${it.name}`),
+        h("strong", { class: "tnum" }, `Rs. ${it.price * it.qty}`)
+      ])
+    ));
+
+    const actions = h("div", { class: "status-actions" });
+    if (isAdminView) {
+      ["pending", "preparing", "ready", "completed", "cancelled"].forEach((st) => {
+        const b = h("button", {
+          type: "button",
+          class: `mini-btn ${o.status === st ? "mini-btn--active" : ""} ${st === "cancelled" && o.status !== st ? "mini-btn--danger" : ""}`
+        }, statusLabel(st));
+        b.addEventListener("click", async () => {
+          b.disabled = true;
+          try {
+            await updateOrderStatus(o.id, st);
+            showToast(`Order ${o.orderRef} → ${statusLabel(st)}`);
+          } catch {
+            showToast("Status update failed.");
+          }
+        });
+        actions.appendChild(b);
+      });
+    } else if (o.status === "pending") {
+      const cancelBtn = h("button", { type: "button", class: "mini-btn mini-btn--danger" }, "Cancel Order");
+      cancelBtn.addEventListener("click", async () => {
+        cancelBtn.disabled = true;
+        try {
+          await updateOrderStatus(o.id, "cancelled");
+          showToast(`Cancelled ${o.orderRef}`);
+        } catch {
+          showToast("Could not cancel order.");
+        }
+      });
+      actions.appendChild(cancelBtn);
+    }
+
+    return h("article", { class: "order-card" }, [
+      h("div", { class: "order-card-head" }, [
+        h("div", {}, [
+          h("h3", { class: "order-ref-title tnum" }, o.orderRef),
+          h("p", { style: "font-size:12.5px;color:var(--ink-dark-2);margin-top:2px" }, `${o.customerName} · ${formatTimestamp(o.createdAt)}`)
+        ]),
+        h("span", { class: `status-badge status-${o.status}` }, statusLabel(o.status))
+      ]),
+      isAdminView
+        ? h("p", { style: "font-size:13.5px;font-weight:700" }, [
+            "Phone: ",
+            h("a", { href: `tel:${o.customerPhone.replace(/\s+/g, "")}`, style: "color:var(--mirch)" }, o.customerPhone)
+          ])
+        : null,
+      itemsUl,
+      o.note ? h("p", { class: "order-note-box" }, `Note: ${o.note}`) : null,
+      h("div", { style: "display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap" }, [
+        h("strong", { class: "tnum", style: "font-family:var(--font-display);font-size:26px;font-weight:800;color:var(--mirch)" }, `Total: Rs. ${o.totalAmount}`),
+        h("span", { style: "font-size:12px;font-weight:700;color:var(--ink-dark-2)" }, `${o.itemCount} item${o.itemCount === 1 ? "" : "s"}`)
+      ]),
+      actions.children.length ? actions : null
+    ]);
+  }
+
+  function buildBulkCard(r, isAdminView) {
+    const actions = h("div", { class: "status-actions" });
+    if (isAdminView) {
+      ["new", "confirmed", "completed", "cancelled"].forEach((st) => {
+        const b = h("button", {
+          type: "button",
+          class: `mini-btn ${r.status === st ? "mini-btn--active" : ""} ${st === "cancelled" && r.status !== st ? "mini-btn--danger" : ""}`
+        }, statusLabel(st));
+        b.addEventListener("click", async () => {
+          b.disabled = true;
+          try {
+            await updateBulkRequestStatus(r.id, st);
+            showToast(`Request ${r.requestRef} → ${statusLabel(st)}`);
+          } catch {
+            showToast("Update failed.");
+          }
+        });
+        actions.appendChild(b);
+      });
+    } else if (r.status === "new") {
+      const cancelBtn = h("button", { type: "button", class: "mini-btn mini-btn--danger" }, "Cancel Request");
+      cancelBtn.addEventListener("click", async () => {
+        cancelBtn.disabled = true;
+        try {
+          await updateBulkRequestStatus(r.id, "cancelled");
+          showToast(`Cancelled ${r.requestRef}`);
+        } catch {
+          showToast("Could not cancel request.");
+        }
+      });
+      actions.appendChild(cancelBtn);
+    }
+
+    return h("article", { class: "order-card" }, [
+      h("div", { class: "order-card-head" }, [
+        h("div", {}, [
+          h("h3", { class: "order-ref-title tnum" }, r.requestRef),
+          h("p", { style: "font-size:12.5px;color:var(--ink-dark-2);margin-top:2px" }, `${r.customerName} · ${r.date} at ${r.timeSlot}`)
+        ]),
+        h("span", { class: `status-badge status-${r.status}` }, statusLabel(r.status))
+      ]),
+      h("p", { style: "font-size:14px;color:var(--ink-dark-2)" }, `Group / Parcel Size: ${r.groupSize}`),
+      isAdminView
+        ? h("p", { style: "font-size:13.5px;font-weight:700" }, [
+            "Phone: ",
+            h("a", { href: `tel:${r.customerPhone.replace(/\s+/g, "")}`, style: "color:var(--mirch)" }, r.customerPhone)
+          ])
+        : null,
+      r.notes ? h("p", { class: "order-note-box" }, r.notes) : null,
+      actions.children.length ? actions : null
+    ]);
+  }
+
+  function renderOrdersPage() {
+    const page = h("div", { "data-route": "orders" });
+    const contentWrap = h("div", { class: "container" });
+
+    const signOutBtn = h("button", { type: "button", class: "btn btn-ghost-light", style: "min-height:40px;padding:0 16px" }, "Sign Out");
+    signOutBtn.addEventListener("click", async () => {
+      clearActiveUnsubs();
+      await signOutUser();
+      showToast("Signed out.");
+    });
+
+    const hero = h("section", { class: "page-hero" }, h("div", { class: "container", style: "display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px" }, [
+      h("div", { class: "page-hero-inner" }, [
+        h("span", { class: "script-tag" }, state.isAdmin ? "owner live kitchen board" : "real-time database tracking"),
+        h("h1", { class: "display-h2", style: "color:#FFFFFF" }, state.isAdmin ? "Kitchen & Orders Panel" : "My Live Orders"),
+        h("p", { style: "color:var(--ink-light-2)" },
+          state.user
+            ? `Signed in as ${state.user.email || state.user.displayName}`
+            : "Sign in with Google to view your live parcel orders, status updates, and advance requests."
+        )
+      ]),
+      state.user ? signOutBtn : null
+    ]));
+
+    function drawOrdersBody() {
+      contentWrap.innerHTML = "";
+      if (!state.authReady) {
+        contentWrap.appendChild(h("p", { style: "padding:24px 0;font-weight:700" }, "Connecting to database..."));
+        return;
+      }
+
+      if (!state.user) {
+        const btn = h("button", { type: "button", class: "btn btn-mirch" }, "Sign In with Google");
+        btn.addEventListener("click", handleGoogleSignIn);
+        contentWrap.appendChild(h("div", { class: "form-panel", style: "max-width:560px;display:flex;flex-direction:column;gap:14px;align-items:flex-start" }, [
+          h("h2", { class: "display-h2", style: "font-size:34px;color:var(--ink-dark)" }, "Track Your Orders Live"),
+          h("p", { style: "color:var(--ink-dark-2)" }, "Google account se login karte hi aapke sabhi food orders aur bulk parcel requests Firestore database mein live dikhenge."),
+          h("div", { style: "display:flex;flex-wrap:wrap;gap:12px" }, [
+            btn,
+            h("a", { class: "btn btn-haldi tnum", href: PHONE_TEL }, `Call ${PHONE}`)
+          ])
+        ]));
+        return;
+      }
+
+      if (state.isAdmin) {
+        const tabBar = h("div", { class: "tab-strip", style: "margin-bottom:24px" });
+        [["kitchen", `Kitchen Orders (${state.adminOrders.length})`], ["bulk", `Bulk Requests (${state.adminBulk.length})`], ["menu", "Live Menu"]].forEach(([key, label]) => {
+          const b = h("button", { type: "button", class: "tab-btn", "aria-pressed": state.ordersTab === key ? "true" : "false" }, label);
+          b.addEventListener("click", () => { state.ordersTab = key; drawOrdersBody(); });
+          tabBar.appendChild(b);
+        });
+        contentWrap.appendChild(tabBar);
+
+        if (state.ordersTab === "kitchen") {
+          const activeCount = state.adminOrders.filter((o) => o.status === "pending" || o.status === "preparing" || o.status === "ready").length;
+          const pendingCount = state.adminOrders.filter((o) => o.status === "pending").length;
+          const revenue = state.adminOrders
+            .filter((o) => o.status !== "cancelled")
+            .reduce((s, o) => s + (Number(o.totalAmount) || 0), 0);
+
+          contentWrap.appendChild(h("div", { class: "kpi-row" }, [
+            h("div", { class: "kpi-card" }, [h("span", {}, "Active Queue"), h("strong", { class: "tnum" }, String(activeCount))]),
+            h("div", { class: "kpi-card" }, [h("span", {}, "Pending Approval"), h("strong", { class: "tnum" }, String(pendingCount))]),
+            h("div", { class: "kpi-card" }, [h("span", {}, "Total Orders"), h("strong", { class: "tnum" }, String(state.adminOrders.length))]),
+            h("div", { class: "kpi-card" }, [h("span", {}, "Order Value"), h("strong", { class: "tnum" }, `Rs. ${revenue}`)])
+          ]));
+
+          const filterRow = h("div", { class: "tab-strip", style: "margin-bottom:18px" });
+          ["ALL", "pending", "preparing", "ready", "completed", "cancelled"].forEach((st) => {
+            const b = h("button", { type: "button", class: `mini-btn ${state.orderFilter === st ? "mini-btn--active" : ""}` }, st === "ALL" ? "All" : statusLabel(st));
+            b.addEventListener("click", () => { state.orderFilter = st; drawOrdersBody(); });
+            filterRow.appendChild(b);
+          });
+          contentWrap.appendChild(filterRow);
+
+          const filtered = state.orderFilter === "ALL"
+            ? state.adminOrders
+            : state.adminOrders.filter((o) => o.status === state.orderFilter);
+
+          if (!filtered.length) {
+            contentWrap.appendChild(h("p", { style: "padding:24px 0;color:var(--ink-dark-2);font-weight:600" }, "Abhi is filter mein koi order nahi hai."));
+          } else {
+            contentWrap.appendChild(h("div", { class: "order-list" }, filtered.map((o) => buildOrderCard(o, true))));
+          }
+        } else if (state.ordersTab === "bulk") {
+          if (!state.adminBulk.length) {
+            contentWrap.appendChild(h("p", { style: "padding:24px 0;color:var(--ink-dark-2);font-weight:600" }, "Abhi koi advance / bulk parcel request nahi aayi hai."));
+          } else {
+            contentWrap.appendChild(h("div", { class: "order-list" }, state.adminBulk.map((r) => buildBulkCard(r, true))));
+          }
+        } else {
+          const allCatalog = [
+            ...DISHES.map((d) => ({ slug: d.slug, name: d.name, category: d.category, price: d.price, available: isItemAvailable(d.slug) })),
+            ...COMBOS.map((c) => ({ slug: c.slug, name: c.name, category: "COMBO", price: c.price, available: isItemAvailable(c.slug) })),
+            ...CHAI_BAR.map((b) => ({ slug: b.slug, name: b.name, category: "CHAI BAR", price: b.price, available: isItemAvailable(b.slug) }))
+          ];
+          const table = h("div", { class: "menu-admin-table" });
+          allCatalog.forEach((item) => {
+            const priceIn = h("input", { class: "menu-price-in tnum", type: "number", min: "1", max: "5000", value: String(item.price), "aria-label": `${item.name} price` });
+            let avail = item.available;
+            const toggleBtn = h("button", { type: "button", class: `mini-btn ${avail ? "mini-btn--active" : "mini-btn--danger"}` }, avail ? "Available" : "Sold Out");
+            toggleBtn.addEventListener("click", () => {
+              avail = !avail;
+              toggleBtn.textContent = avail ? "Available" : "Sold Out";
+              toggleBtn.className = `mini-btn ${avail ? "mini-btn--active" : "mini-btn--danger"}`;
+            });
+            const saveBtn = h("button", { type: "button", class: "btn btn-dark", style: "min-height:38px;padding:0 16px;font-size:12px" }, "Save");
+            saveBtn.addEventListener("click", async () => {
+              saveBtn.disabled = true;
+              saveBtn.textContent = "Saving...";
+              try {
+                const newPrice = Math.max(1, Math.min(5000, Number(priceIn.value) || item.price));
+                await saveMenuOverride({ slug: item.slug, name: item.name, category: item.category, price: newPrice, available: avail });
+                state.menuOverrides[item.slug] = { slug: item.slug, name: item.name, category: item.category, price: newPrice, available: avail };
+                applyMenuOverrides();
+                syncAllBagUI();
+                showToast(`Updated ${item.name} · Rs. ${newPrice}`);
+              } catch {
+                showToast("Could not update menu item.");
+              } finally {
+                saveBtn.disabled = false;
+                saveBtn.textContent = "Save";
+              }
+            });
+            table.appendChild(h("div", { class: "menu-admin-row" }, [
+              h("div", {}, [
+                h("strong", { style: "display:block;font-family:var(--font-display);font-size:22px;text-transform:uppercase;line-height:1" }, item.name),
+                h("span", { style: "font-size:11.5px;font-weight:700;color:var(--ink-dark-2)" }, item.category)
+              ]),
+              priceIn,
+              toggleBtn,
+              saveBtn
+            ]));
+          });
+          contentWrap.appendChild(table);
+        }
+        return;
+      }
+
+      // Customer live orders view
+      contentWrap.appendChild(h("h2", { class: "display-h2", style: "font-size:34px;color:var(--ink-dark);margin-bottom:16px" }, "Food Orders"));
+      if (!state.myOrders.length) {
+        contentWrap.appendChild(h("div", { class: "form-panel", style: "margin-bottom:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px" }, [
+          h("p", { style: "color:var(--ink-dark-2);font-weight:600" }, "Aapne abhi tak koi online order nahi diya hai. Garama-garam menu se order karo!"),
+          h("a", { class: "btn btn-mirch", href: "#/menu" }, "Browse Menu →")
+        ]));
+      } else {
+        contentWrap.appendChild(h("div", { class: "order-list", style: "margin-bottom:36px" }, state.myOrders.map((o) => buildOrderCard(o, false))));
+      }
+
+      contentWrap.appendChild(h("h2", { class: "display-h2", style: "font-size:34px;color:var(--ink-dark);margin-bottom:16px" }, "Advance / Bulk Requests"));
+      if (!state.myBulk.length) {
+        contentWrap.appendChild(h("p", { style: "color:var(--ink-dark-2);font-weight:600" }, "Koi advance parcel request nahi hai."));
+      } else {
+        contentWrap.appendChild(h("div", { class: "order-list" }, state.myBulk.map((r) => buildBulkCard(r, false))));
+      }
+    }
+
+    clearActiveUnsubs();
+    if (state.authReady && state.user) {
+      if (state.isAdmin) {
+        activeUnsubs.push(subscribeAllOrdersForAdmin((rows) => { state.adminOrders = rows; drawOrdersBody(); }));
+        activeUnsubs.push(subscribeAllBulkRequestsForAdmin((rows) => { state.adminBulk = rows; drawOrdersBody(); }));
+      } else {
+        activeUnsubs.push(subscribeMyOrders(state.user.uid, (rows) => { state.myOrders = rows; drawOrdersBody(); }));
+        activeUnsubs.push(subscribeMyBulkRequests(state.user.uid, (rows) => { state.myBulk = rows; drawOrdersBody(); }));
+      }
+    }
+    drawOrdersBody();
+
+    page.append(hero, h("section", { class: "orders-sec" }, contentWrap), buildCallBanner());
+    return page;
+  }
+
   /* ---------- ROUTER ---------- */
   const mainEl = document.getElementById("main");
 
@@ -2883,6 +3689,7 @@ import {
     if (clean === "/menu") return { key: "menu" };
     if (clean === "/combos") return { key: "combos" };
     if (clean === "/chai" || clean === "/cellar") return { key: "chai" };
+    if (clean === "/orders" || clean === "/admin") return { key: "orders" };
     if (clean === "/story") return { key: "story" };
     if (clean === "/contact" || clean === "/reserve") return { key: "contact" };
     if (clean.startsWith("/dish/")) return { key: "dish", slug: clean.slice(6) };
@@ -2890,6 +3697,7 @@ import {
   }
 
   function renderCurrentRoute() {
+    clearActiveUnsubs();
     const route = parseRoute(location.hash);
     document.querySelectorAll("[data-nav]").forEach((a) => {
       const target = a.getAttribute("data-nav");
@@ -2902,6 +3710,7 @@ import {
     if (route.key === "menu") view = renderMenuPage();
     else if (route.key === "combos") view = renderCombosPage();
     else if (route.key === "chai") view = renderChaiPage();
+    else if (route.key === "orders") view = renderOrdersPage();
     else if (route.key === "story") view = renderStoryPage();
     else if (route.key === "contact") view = renderContactPage();
     else if (route.key === "dish") view = renderDishPage(route.slug);
@@ -2914,6 +3723,25 @@ import {
   }
 
   window.addEventListener("hashchange", renderCurrentRoute);
+
+  /* Header & Mobile Account Actions */
+  document.getElementById("auth-header-btn").addEventListener("click", async () => {
+    if (state.user) {
+      location.hash = "#/orders";
+    } else {
+      await handleGoogleSignIn();
+    }
+  });
+  document.getElementById("auth-sheet-btn").addEventListener("click", async () => {
+    closeMenu();
+    if (state.user) {
+      clearActiveUnsubs();
+      await signOutUser();
+      showToast("Signed out.");
+    } else {
+      await handleGoogleSignIn();
+    }
+  });
 
   /* Mobile sheet */
   const menuSheet = document.getElementById("menu-sheet");
@@ -2941,8 +3769,63 @@ import {
     }
   });
 
+  onAuthStateChanged(auth, async (user) => {
+    state.user = user;
+    state.authReady = true;
+    if (user && user.emailVerified) {
+      try {
+        await ensureUserProfile(user);
+      } catch {
+        /* logged inside helper */
+      }
+      state.isAdmin = await checkIsAdmin(user);
+      try {
+        const remote = await fetchUserCart(user.uid);
+        if (remote.length > 0) {
+          const merged = new Map();
+          remote.forEach((it) => {
+            const cat = findCatalogItem(it.slug);
+            if (cat && isItemAvailable(it.slug)) {
+              merged.set(it.slug, { ...cat, qty: Math.max(1, Math.min(99, Number(it.qty) || 1)) });
+            }
+          });
+          state.bag.forEach((it) => {
+            const cat = findCatalogItem(it.slug);
+            if (cat && isItemAvailable(it.slug)) {
+              const prev = merged.get(it.slug);
+              merged.set(it.slug, { ...cat, qty: Math.max(prev ? prev.qty : 0, it.qty) });
+            }
+          });
+          suppressCloudCartSave = true;
+          state.bag = Array.from(merged.values());
+          lastSavedCartSig = cartSig(remote);
+          syncAllBagUI();
+          suppressCloudCartSave = false;
+          scheduleCloudCartSave();
+        } else if (state.bag.length > 0) {
+          lastSavedCartSig = "";
+          scheduleCloudCartSave();
+        }
+      } catch {
+        suppressCloudCartSave = false;
+      }
+    } else {
+      state.isAdmin = false;
+      state.adminOrders = [];
+      state.adminBulk = [];
+      state.myOrders = [];
+      state.myBulk = [];
+      lastSavedCartSig = "";
+    }
+    syncAuthUI();
+    if (!bagBackdrop.hidden) renderBag();
+    const r = parseRoute(location.hash);
+    if (r.key === "orders" || r.key === "contact") renderCurrentRoute();
+  });
+
   initGlobalMotion();
   renderCurrentRoute();
+  refreshMenuOverrides(true);
 })();
 </script>
 </body>
